@@ -12,7 +12,7 @@
       "notes": [
         {
           "label": "Fala-chave",
-          "text": "O trabalho que o grupo apresenta é a dissertação de Lara Jordana Lima da Silva, defendida em 2025 no PPGE da UFAL, sob orientação de Rosemeire Reis. A pergunta nasceu no próprio curso de Pedagogia. Ao conviver com colegas que levavam os filhos para as aulas, Lara começou a se perguntar quanto trabalho era necessário para conseguir estar ali."
+          "text": "O trabalho que o grupo apresenta é a dissertação de Lara Jordana Lima da Silva, defendida em 2025 no PPGE da UFAL, no Centro de Educação. A pergunta nasceu no próprio curso de Pedagogia. Ao conviver com colegas que levavam os filhos para as aulas, Lara começou a se perguntar quanto trabalho era necessário para conseguir estar ali."
         },
         {
           "label": "Exemplo e interpretação",
@@ -27,7 +27,7 @@
           "text": "Silva (2025), p. 10–16."
         }
       ],
-      "html": "<main class=\"scene blue\" data-page=\"s1\"><div class=\"copy\"><h1>Permanecer<br>na Pedagogia</h1><p>Permanência de jovens-mães-estudantes no curso de Pedagogia: narrativas, adversidades e enfrentamentos.<br><small>Lara Jordana Lima da Silva · Mestrado em Educação · 2025</small></p></div><figure><svg role=\"img\" aria-label=\"Três percursos formam as páginas de um caderno.\" viewBox=\"0 0 600 540\"><path d=\"M54 370 Q170 298 300 360 Q430 280 550 310 M54 340 Q174 269 300 330 Q430 248 550 280 M54 310 Q174 232 300 300 Q430 214 550 250\"/><path class=\"accent\" d=\"M300 300v60\"/></svg></figure><footer><span class=\"short-cite\">(Silva, 2025)</span><span>1 / 20</span></footer></main>"
+      "html": "<main class=\"scene blue\" data-page=\"s1\"><div class=\"copy\"><h1 class=\"cover-title\">Permanência de jovens-mães-estudantes no curso de Pedagogia: narrativas, adversidades e enfrentamentos</h1><p><small>Lara Jordana Lima da Silva · Mestrado em Educação · 2025</small></p></div><figure><svg role=\"img\" aria-label=\"Três percursos formam as páginas de um caderno.\" viewBox=\"0 0 600 540\"><path d=\"M54 370 Q170 298 300 360 Q430 280 550 310 M54 340 Q174 269 300 330 Q430 248 550 280 M54 310 Q174 232 300 300 Q430 214 550 250\"/><path class=\"accent\" d=\"M300 300v60\"/></svg></figure><footer><span class=\"short-cite\">(Silva, 2025)</span><span>1 / 20</span></footer></main>"
     },
     {
       "id": "permanencia-2",
@@ -48,12 +48,12 @@
           "text": "Silva (2025), p. 92–105."
         }
       ],
-      "html": "<main class=\"scene cream\" data-page=\"s2\"><div class=\"copy\"><h1>Antes da chamada</h1><p>Anália pegou o ônibus com duas crianças e três bolsas para assistir à aula. Na chamada, esse percurso cabe em uma palavra: presente.</p></div><figure><svg role=\"img\" aria-label=\"Uma chamada registra apenas a presença.\" viewBox=\"0 0 600 540\"><text x=\"64\" y=\"150\">Chamada</text><path d=\"M64 183h470 M64 258h470 M64 333h470 M64 408h470\"/><path class=\"accent\" d=\"m465 221 16 15 32-41\"/></svg></figure><footer><span class=\"short-cite\">(Silva, 2025)</span><span>2 / 20</span></footer></main>"
+      "html": "<main class=\"projector cream\"><h1>Antes da chamada</h1><p class=\"caption\">Anália, a caminho da aula.</p><svg class=\"plate\" viewBox=\"0 0 1400 440\" role=\"img\" aria-label=\"Duas crianças e três bolsas no trajeto de ônibus até a aula.\"><path class=\"accent\" d=\"M120 230H1170\"/><circle cx=\"120\" cy=\"230\" r=\"12\" class=\"dot\"/><text x=\"108\" y=\"290\" class=\"label\">Casa</text><text x=\"250\" y=\"188\" class=\"mid\">2 crianças · 3 bolsas</text><circle cx=\"780\" cy=\"230\" r=\"12\" class=\"dot\"/><text x=\"768\" y=\"290\" class=\"label\">Ônibus</text><circle cx=\"1170\" cy=\"230\" r=\"12\" class=\"dot\"/><text x=\"1158\" y=\"290\" class=\"label\">Aula</text></svg><footer><span class=\"short-cite\">(Silva, 2025)</span><span>2 / 20</span></footer></main>"
     },
     {
       "id": "permanencia-3",
       "section": "Objetivos, questão de pesquisa, metodologia e resultados",
-      "title": "A questão que orientou a pesquisa",
+      "title": "Como elas conseguem permanecer?",
       "presenter": "Rute · Tópico 2 · Objetivos, questão de pesquisa, metodologia e resultados",
       "notes": [
         {
@@ -65,20 +65,16 @@
           "text": "Silva emprega situação-limite para discutir obstáculos que se constituem socialmente e tática para compreender o que as estudantes conseguem fazer dentro das condições disponíveis. Anália desloca a leitura para a noite. Essa reorganização ajuda a explicar a continuidade do estudo e o custo que ela assume."
         },
         {
-          "label": "Exemplo e interpretação",
-          "text": "Na leitura que Silva faz de Freire, uma situação-limite tem condições históricas e concretas. Já a tática, em Certeau, aproveita uma possibilidade dentro de condições que a pessoa tem pouco poder para definir. Quando Anália transfere a leitura para depois que os filhos dormem, ela abre uma possibilidade de estudar. A distribuição do cuidado que tornou esse ajuste necessário continua em questão."
-        },
-        {
           "label": "Referência",
           "text": "Silva (2025), p. 14–15."
         }
       ],
-      "html": "<main class=\"scene flip peach\" data-page=\"s3\"><div class=\"copy\"><h1>A questão que orientou a pesquisa</h1><p>Quais situações-limite as jovens-mães-estudantes enfrentam na Pedagogia da UFAL e que táticas mobilizam para permanecer no curso?</p></div><figure><svg role=\"img\" aria-label=\"O percurso entre ingressar e permanecer contém desvios.\" viewBox=\"0 0 600 540\"><circle cx=\"76\" cy=\"306\" r=\"11\"/><path d=\"M88 306h80c74 0 14-146 98-146s18 182 113 182h136\"/><path class=\"accent\" d=\"m494 322 22 20-22 21\"/><text x=\"45\" y=\"385\">Ingresso</text><text x=\"380\" y=\"409\">Permanência</text></svg></figure><footer><span class=\"short-cite\">(Silva, 2025)</span><span>3 / 20</span></footer></main>"
+      "html": "<main class=\"projector peach\"><h1>Como elas conseguem permanecer?</h1><p class=\"caption\">Situações-limite e táticas na Pedagogia da UFAL.</p><svg class=\"plate\" viewBox=\"0 0 1400 440\" role=\"img\" aria-label=\"Uma trajetória encontra um obstáculo e abre outro caminho.\"><path class=\"faint\" d=\"M90 270h390 M515 118v225\"/><path class=\"accent\" d=\"M100 270h293q62 0 72-76t90-76h420q80 0 100 75t110 77\"/><text x=\"280\" y=\"337\" class=\"label\">Obstáculo</text><text x=\"740\" y=\"92\" class=\"label\">Tática</text><circle cx=\"1185\" cy=\"270\" r=\"12\" class=\"dot\"/></svg><footer><span class=\"short-cite\">(Silva, 2025)</span><span>3 / 20</span></footer></main>"
     },
     {
       "id": "permanencia-4",
       "section": "Objetivos, questão de pesquisa, metodologia e resultados",
-      "title": "O desenho da pesquisa",
+      "title": "Da busca à escuta",
       "presenter": "Rute · Tópico 2 · Objetivos, questão de pesquisa, metodologia e resultados",
       "notes": [
         {
@@ -98,7 +94,7 @@
           "text": "Silva (2025), p. 14–15, 41–52."
         }
       ],
-      "html": "<main class=\"methods cream\" data-page=\"s4\"><h1>Da busca à escuta</h1><div class=\"numbers\"><section><strong>20</strong><h2>produções localizadas</h2><p>Levantamento de 2020 a 2023 sobre maternidade e universidade.</p></section><section><strong>5</strong><h2>trabalhos aprofundados</h2><p>Recorte de Pedagogia em universidades federais.</p></section><section><strong>3</strong><h2>estudantes entrevistadas</h2><p>Voluntárias do 5º ao 9º período. Entrevistas pelo Google Meet.</p></section></div><p>A autora mapeou estudos, interpretou trajetórias e reuniu propostas das estudantes.</p><footer><span class=\"short-cite\">(Silva, 2025)</span><span>4 / 20</span></footer></main>"
+      "html": "<main class=\"projector cream\"><h1>Da busca à escuta</h1><p class=\"caption\">Levantamento bibliográfico e entrevistas biográficas.</p><svg class=\"plate\" viewBox=\"0 0 1400 440\" role=\"img\" aria-label=\"Vinte produções localizadas, cinco aprofundadas e três estudantes entrevistadas.\"><text x=\"70\" y=\"250\" class=\"huge\">20</text><text x=\"80\" y=\"330\" class=\"label\">produções localizadas</text><path class=\"\" d=\"M322 190h106m-17-18 18 18-18 18\"/><text x=\"508\" y=\"250\" class=\"huge\">5</text><text x=\"510\" y=\"330\" class=\"label\">trabalhos aprofundados</text><path class=\"faint\" d=\"M875 85v270\"/><text x=\"1000\" y=\"250\" class=\"huge\">3</text><text x=\"1000\" y=\"330\" class=\"label\">estudantes ouvidas</text></svg><footer><span class=\"short-cite\">(Silva, 2025)</span><span>4 / 20</span></footer></main>"
     },
     {
       "id": "permanencia-5",
@@ -119,12 +115,12 @@
           "text": "Silva (2025), p. 44–49."
         }
       ],
-      "html": "<main class=\"scene flip pink\" data-page=\"s5\"><div class=\"copy\"><h1>Da entrevista à interpretação</h1><p>A autora identifica o que retorna em cada relato e como a jovem age diante dessas situações. Só depois compara as três trajetórias.</p></div><figure><svg role=\"img\" aria-label=\"O motivo reaparece em uma história antes da comparação entre histórias.\" viewBox=\"0 0 600 540\"><path d=\"M64 185h476 M64 255h480 M64 325h455\"/><path class=\"accent\" d=\"M110 200h75 M300 270h75 M216 340h75\"/><text x=\"65\" y=\"417\">Motivos recorrentes</text></svg></figure><footer><span class=\"short-cite\">(Silva, 2025; Delory-Momberger, 2012)</span><span>5 / 20</span></footer></main>"
+      "html": "<main class=\"projector pink\"><h1>Da entrevista à interpretação</h1><p class=\"caption\">Primeiro, a trajetória de cada jovem. Depois, o que atravessa as três.</p><svg class=\"plate\" viewBox=\"0 0 1400 440\" role=\"img\" aria-label=\"Três linhas com motivos recorrentes se aproximam para a leitura transversal.\"><path class=\"\" d=\"M100 110h300q85 0 135 55t145 55h530 M100 220h1100 M100 330h300q86 0 135-55t145-55\"/><circle cx=\"240\" cy=\"110\" r=\"12\" class=\"dot\"/><circle cx=\"370\" cy=\"220\" r=\"12\" class=\"dot\"/><circle cx=\"280\" cy=\"330\" r=\"12\" class=\"dot\"/><text x=\"75\" y=\"400\" class=\"label\">Leitura individual</text><text x=\"910\" y=\"313\" class=\"label\">Temas compartilhados</text></svg><footer><span class=\"short-cite\">(Silva, 2025; Delory-Momberger, 2012)</span><span>5 / 20</span></footer></main>"
     },
     {
       "id": "permanencia-6",
       "section": "Objetivos, questão de pesquisa, metodologia e resultados",
-      "title": "Nísia · Escutar a filha",
+      "title": "Nísia",
       "presenter": "Rute · Tópico 2 · Objetivos, questão de pesquisa, metodologia e resultados",
       "notes": [
         {
@@ -140,12 +136,12 @@
           "text": "Silva (2025), p. 65–81, 103."
         }
       ],
-      "html": "<main class=\"scene mint\" data-page=\"s6\"><div class=\"copy\"><h1>Nísia</h1><p>Na Pedagogia, Nísia passou a prestar mais atenção às vontades da filha. Ela reconhece na relação entre as duas algo que aprendeu na universidade.</p></div><figure><blockquote>Aprender a escutar a filha</blockquote></figure><footer><span class=\"short-cite\">(Silva, 2025)</span><span>6 / 20</span></footer></main>"
+      "html": "<main class=\"projector mint\"><h1>Nísia</h1><p class=\"caption\">Na convivência com a filha, Nísia reconhece algo que aprendeu na Pedagogia.</p><svg class=\"plate\" viewBox=\"0 0 1400 440\" role=\"img\" aria-label=\"A aprendizagem ganha forma na escuta.\"><path class=\"accent\" d=\"M265 110c160 25 160 203 85 254 M1090 343c-160-25-165-206-81-254\"/><text x=\"420\" y=\"240\" class=\"display\">Escutar a filha</text></svg><footer><span class=\"short-cite\">(Silva, 2025)</span><span>6 / 20</span></footer></main>"
     },
     {
       "id": "permanencia-7",
       "section": "Objetivos, questão de pesquisa, metodologia e resultados",
-      "title": "Bertha · Ser convidada",
+      "title": "Bertha",
       "presenter": "Rute · Tópico 2 · Objetivos, questão de pesquisa, metodologia e resultados",
       "notes": [
         {
@@ -161,12 +157,12 @@
           "text": "Silva (2025), p. 81–92, 104–106, 114."
         }
       ],
-      "html": "<main class=\"scene flip peach\" data-page=\"s7\"><div class=\"copy\"><h1>Bertha</h1><p>Depois de retomar os estudos pela EJA, Bertha chegou à federal. Ela se lembra da professora que a convidou a participar quando ainda se sentia pouco vista no curso.</p></div><figure><svg role=\"img\" aria-label=\"Uma cadeira à mesa representa o convite recebido por Bertha.\" viewBox=\"0 0 600 540\"><path d=\"M80 250h430 M115 251v115 M480 251v115\"/><path class=\"accent\" d=\"M261 281h92v59h-92z M268 341v66 M346 341v66\"/><text x=\"78\" y=\"176\">Um convite</text></svg></figure><footer><span class=\"short-cite\">(Silva, 2025)</span><span>7 / 20</span></footer></main>"
+      "html": "<main class=\"projector peach\"><h1>Bertha</h1><p class=\"caption\">Um convite de uma professora mudou a maneira como Bertha se sentia vista no curso.</p><svg class=\"plate\" viewBox=\"0 0 1400 440\" role=\"img\" aria-label=\"Uma cadeira junto à mesa representa o convite docente.\"><path class=\"\" d=\"M215 170h932 M265 171v136 M1100 171v136\"/><path class=\"accent\" d=\"M651 219h140v91H651z M665 310v70 M777 310v70\"/></svg><footer><span class=\"short-cite\">(Silva, 2025)</span><span>7 / 20</span></footer></main>"
     },
     {
       "id": "permanencia-8",
       "section": "Objetivos, questão de pesquisa, metodologia e resultados",
-      "title": "Anália · Tempo para ler",
+      "title": "Anália",
       "presenter": "Rute · Tópico 2 · Objetivos, questão de pesquisa, metodologia e resultados",
       "notes": [
         {
@@ -182,12 +178,12 @@
           "text": "Silva (2025), p. 92–105."
         }
       ],
-      "html": "<main class=\"scene blue\" data-page=\"s8\"><div class=\"copy\"><h1>Anália</h1><p>De dia, o cuidado interrompia a leitura. Depois que os filhos dormiam, Anália conseguia acompanhar um texto por mais tempo. O atendimento infantil em período integral também mudou sua rotina.</p></div><figure><svg role=\"img\" aria-label=\"A linha fragmentada representa a leitura durante o dia. A linha contínua representa a leitura à noite.\" viewBox=\"0 0 600 540\"><text x=\"50\" y=\"170\">Durante o dia</text><path d=\"M52 211h67m32 0h37m42 0h76m36 0h29m31 0h82\"/><text x=\"50\" y=\"330\">Depois que dormem</text><path class=\"accent\" d=\"M52 371h435\"/></svg></figure><footer><span class=\"short-cite\">(Silva, 2025)</span><span>8 / 20</span></footer></main>"
+      "html": "<main class=\"projector blue\"><h1>Anália</h1><p class=\"caption\">Depois que os filhos dormiam, a leitura ganhava continuidade.</p><svg class=\"plate\" viewBox=\"0 0 1400 440\" role=\"img\" aria-label=\"Leitura interrompida durante o dia e contínua à noite.\"><text x=\"90\" y=\"155\" class=\"mid\">De dia</text><text x=\"90\" y=\"315\" class=\"mid\">À noite</text><path class=\"\" d=\"M380 137h90m55 0h42m70 0h117m68 0h59m69 0h122m48 0h60\"/><path class=\"accent\" d=\"M380 300h805\"/></svg><footer><span class=\"short-cite\">(Silva, 2025)</span><span>8 / 20</span></footer></main>"
     },
     {
       "id": "permanencia-9",
       "section": "Objetivos, questão de pesquisa, metodologia e resultados",
-      "title": "Cinco resultados, três trajetórias",
+      "title": "Três histórias, cinco temas",
       "presenter": "Rute · Tópico 2 · Objetivos, questão de pesquisa, metodologia e resultados",
       "notes": [
         {
@@ -207,18 +203,22 @@
           "text": "Silva (2025), p. 102–109."
         }
       ],
-      "html": "<main class=\"scene cream\" data-page=\"s9\"><div class=\"copy\"><h1>Cinco resultados, três trajetórias</h1><p>A maternidade mobiliza projetos e intensifica conflitos de tempo. As redes de apoio sustentam o cotidiano. As jovens reelaboram expectativas sobre si e constroem projetos de futuro.</p></div><figure><svg role=\"img\" aria-label=\"Três histórias se aproximam sem se confundir.\" viewBox=\"0 0 600 540\"><path d=\"M46 160C173 160 202 340 355 269S476 155 550 163 M46 296C204 296 206 196 353 236S467 315 550 317\"/><path class=\"accent\" d=\"M46 405C139 405 218 250 330 251S460 379 550 397\"/></svg></figure><footer><span class=\"short-cite\">(Silva, 2025)</span><span>9 / 20</span></footer></main>"
+      "html": "<main class=\"projector cream\"><h1>Três histórias, cinco temas</h1><svg class=\"plate\" viewBox=\"0 0 1400 440\" role=\"img\" aria-label=\"Temas transversais identificados na dissertação.\"><path class=\"accent\" d=\"M80 225Q300 40 555 196T975 217t345-100\"/><text x=\"80\" y=\"345\" class=\"label\">Maternidade</text><text x=\"210\" y=\"92\" class=\"label\">Conflitos de tempo</text><text x=\"540\" y=\"330\" class=\"label\">Redes de apoio</text><text x=\"710\" y=\"100\" class=\"label\">Identidades</text><text x=\"1030\" y=\"320\" class=\"label\">Projetos de futuro</text></svg><footer><span class=\"short-cite\">(Silva, 2025)</span><span>9 / 20</span></footer></main>"
     },
     {
       "id": "permanencia-10",
-      "title": "O que a escolha do método explica",
+      "title": "O alcance da escuta",
       "section": "Coerência e discrepâncias entre objetivos, questão, método e resultados",
       "presenter": "Alícia · Tópico 3 · Coerência e discrepâncias entre objetivos, questão, método e resultados",
-      "html": "<main class=\"argument pink\"><h1>O que a escolha do método explica</h1><div class=\"argument-body\"><p>As três participantes continuavam matriculadas. Suas narrativas permitem compreender como permaneceram e o que essa permanência lhes custou.</p><p>Ler cada trajetória antes de aproximá-las preserva uma diferença: o apoio que libera tempo para Anália pode assumir, para Bertha, a forma de um convite para participar.</p></div><footer><span class=\"short-cite\">(Silva, 2025; Delory-Momberger, 2012)</span><span>10 / 20</span></footer></main>",
+      "html": "<main class=\"projector pink\"><h1>O alcance da escuta</h1><p class=\"caption\">A pesquisa ouviu quem continuava matriculada.</p><svg class=\"plate\" viewBox=\"0 0 1400 440\" role=\"img\" aria-label=\"Os relatos alcançam a experiência de permanecer. A evasão está fora desse recorte.\"><rect x=\"70\" y=\"95\" width=\"600\" height=\"240\" rx=\"12\"/><text x=\"115\" y=\"178\" class=\"label\">Dentro do recorte</text><text x=\"115\" y=\"259\" class=\"mid\">Como permaneceram</text><path class=\"faint\" d=\"M740 112v208\"/><text x=\"824\" y=\"178\" class=\"label\">Fora do recorte</text><text x=\"824\" y=\"259\" class=\"mid\">Quem precisou sair</text></svg><footer><span class=\"short-cite\">(Silva, 2025; Delory-Momberger, 2012)</span><span>10 / 20</span></footer></main>",
       "notes": [
         {
           "label": "Fala-chave",
           "text": "A força do desenho está na correspondência entre o verbo compreender e o material produzido. Se eu partisse de uma lista de obstáculos, poderia contar quantas vezes cada jovem menciona o cuidado. A leitura dos motivos recorrentes e de sua gestão permite acompanhar o que ela fez diante deles e que sentido isso assumiu em sua história."
+        },
+        {
+          "label": "Desenvolvimento",
+          "text": "As três participantes continuavam matriculadas. Suas narrativas permitem compreender como permaneceram e o que essa permanência lhes custou. Ler cada trajetória antes de aproximá-las preserva uma diferença: o apoio que libera tempo para Anália pode assumir, para Bertha, a forma de um convite para participar."
         },
         {
           "label": "Exemplo e interpretação",
@@ -232,14 +232,18 @@
     },
     {
       "id": "permanencia-11",
-      "title": "Quem interpreta a experiência?",
+      "title": "A restituição prevista e a realizada",
       "section": "Coerência e discrepâncias entre objetivos, questão, método e resultados",
       "presenter": "Alícia · Tópico 3 · Coerência e discrepâncias entre objetivos, questão, método e resultados",
-      "html": "<main class=\"argument pink\"><h1>Quem interpreta a experiência?</h1><div class=\"argument-body\"><p>As estudantes receberam a análise por escrito. A segunda conversa prevista para a restituição não ocorreu.</p><p>Isso importa porque uma participante pode reconhecer os fatos e, ainda assim, discordar do peso que a pesquisadora atribuiu a um episódio.</p></div><footer><span class=\"short-cite\">(Silva, 2025; Reis, 2025)</span><span>11 / 20</span></footer></main>",
+      "html": "<main class=\"projector pink\"><h1>A restituição prevista e a realizada</h1><p class=\"caption\">As estudantes receberam a análise por escrito.</p><svg class=\"plate\" viewBox=\"0 0 1400 440\" role=\"img\" aria-label=\"O segundo encontro previsto e a devolução por escrito realizada constituem condições diferentes de diálogo.\"><text x=\"70\" y=\"150\" class=\"label\">Previsto</text><text x=\"70\" y=\"310\" class=\"label\">Realizado</text><path class=\"accent\" d=\"M315 140h260 M315 299h260\"/><text x=\"640\" y=\"157\" class=\"mid\">Segunda conversa</text><text x=\"640\" y=\"318\" class=\"mid\">Envio da análise</text></svg><footer><span class=\"short-cite\">(Silva, 2025; Reis, 2025)</span><span>11 / 20</span></footer></main>",
       "notes": [
         {
           "label": "Fala-chave",
-          "text": "No capítulo 6 do livro de Reis, a restituição reflexiva dialogada integra o próprio trabalho de interpretação. A participante pode acrescentar uma lembrança, contestar uma associação ou descobrir outra forma de compreender o que narrou. Na dissertação, o envio escrito abriu uma possibilidade de revisão. O registro disponível não autoriza afirmar que houve uma reelaboração conjunta em uma segunda entrevista."
+          "text": "No capítulo 6 do livro de Reis (2025), a restituição reflexiva dialogada integra o próprio trabalho de interpretação. A participante pode acrescentar uma lembrança, contestar uma associação ou descobrir outra forma de compreender o que narrou. Na dissertação, o envio escrito abriu uma possibilidade de revisão. O registro disponível não autoriza afirmar que houve uma reelaboração conjunta em uma segunda entrevista."
+        },
+        {
+          "label": "Desenvolvimento",
+          "text": "As estudantes receberam a análise por escrito. A segunda conversa prevista para a restituição não ocorreu. Isso importa porque uma participante pode reconhecer os fatos e, ainda assim, discordar do peso que a pesquisadora atribuiu a um episódio."
         },
         {
           "label": "Exemplo e interpretação",
@@ -257,14 +261,18 @@
     },
     {
       "id": "permanencia-12",
-      "title": "O que um convite permite conhecer",
+      "title": "O convite que Bertha guardou",
       "section": "Diálogo entre os referenciais do estudo e os do seminário",
       "presenter": "André · Tópico 4 · Diálogo entre os referenciais do estudo e os do seminário",
-      "html": "<main class=\"argument cream\"><h1>O que um convite permite conhecer</h1><div class=\"argument-body\"><p>Na história de Bertha, o convite de uma professora ganha importância junto de uma lembrança: a de ter passado pelo curso sentindo que poucas pessoas a viam.</p><p>Delory-Momberger ajuda a ler como Bertha compõe essa história. Com Charlot, podemos perguntar o que aquele reconhecimento tornou possível desejar e aprender.</p></div><footer><span class=\"short-cite\">(Silva, 2025; Delory-Momberger, 2022; Charlot, 2022; Reis, 2021)</span><span>12 / 20</span></footer></main>",
+      "html": "<main class=\"projector cream\"><h1>O convite que Bertha guardou</h1><p class=\"caption\">Um episódio, duas perguntas de leitura.</p><svg class=\"plate\" viewBox=\"0 0 1400 440\" role=\"img\" aria-label=\"Delory-Momberger e Charlot permitem investigar dimensões distintas do convite.\"><circle cx=\"686\" cy=\"95\" r=\"12\" class=\"dot\"/><path class=\"accent\" d=\"M686 106v45Q686 220 345 220 M686 151Q686 220 1050 220\"/><text x=\"82\" y=\"296\" class=\"mid\">Como ela narra o vivido?</text><text x=\"82\" y=\"357\" class=\"label\">Delory-Momberger (2022)</text><text x=\"750\" y=\"296\" class=\"mid\">O que a mobiliza a aprender?</text><text x=\"750\" y=\"357\" class=\"label\">Charlot (2022)</text></svg><footer><span class=\"short-cite\">(Silva, 2025; Delory-Momberger, 2022; Charlot, 2022; Reis, 2021)</span><span>12 / 20</span></footer></main>",
       "notes": [
         {
           "label": "Fala-chave",
-          "text": "Reis mostra que as duas perspectivas se encontram na atenção ao sujeito singular e social, embora façam perguntas diferentes. Pela pesquisa biográfica, interessa como Bertha relaciona episódios separados e lhes atribui um lugar na história que conta hoje. Pela relação com o saber, interessa a atividade em que ela pode se engajar, o sentido dessa atividade e a relação com quem a reconheceu como possível participante."
+          "text": "Reis (2021) mostra que as duas perspectivas se encontram na atenção ao sujeito singular e social, embora façam perguntas diferentes. Pela pesquisa biográfica, interessa como Bertha relaciona episódios separados e lhes atribui um lugar na história que conta hoje. Pela relação com o saber, interessa a atividade em que ela pode se engajar, o sentido dessa atividade e a relação com quem a reconheceu como possível participante."
+        },
+        {
+          "label": "Desenvolvimento",
+          "text": "Na história de Bertha, o convite de uma professora ganha importância junto de uma lembrança: a de ter passado pelo curso sentindo que poucas pessoas a viam. Delory-Momberger (2022) ajuda a ler como Bertha compõe essa história. Com Charlot (2022), podemos perguntar o que aquele reconhecimento tornou possível desejar e aprender."
         },
         {
           "label": "Exemplo e interpretação",
@@ -281,15 +289,19 @@
       "title": "Quando a Pedagogia chega em casa",
       "section": "Diálogo entre os referenciais do estudo e os do seminário",
       "presenter": "André · Tópico 4 · Diálogo entre os referenciais do estudo e os do seminário",
-      "html": "<main class=\"argument mint\"><h1>Quando a Pedagogia chega em casa</h1><div class=\"argument-body\"><p>Nísia reconhece um efeito da formação na maneira de escutar os desejos da filha. É um dos momentos em que a dissertação mostra o que se aprende ao permanecer.</p><p>Reis e Melin ajudam a perceber essa apropriação: o saber da formação ganha relevância quando a estudante consegue usá-lo para interpretar uma situação e agir de outro modo.</p></div><footer><span class=\"short-cite\">(Silva, 2025; Charlot, 2022; Reis; Melin, 2025)</span><span>13 / 20</span></footer></main>",
+      "html": "<main class=\"projector mint\"><h1>Quando a Pedagogia chega em casa</h1><p class=\"caption\">Nísia percebe a formação no modo de escutar a filha.</p><svg class=\"plate\" viewBox=\"0 0 1400 440\" role=\"img\" aria-label=\"Apropriação do saber conecta a formação à vida cotidiana.\"><text x=\"93\" y=\"238\" class=\"display\">Na graduação</text><path class=\"accent\" d=\"M570 214q65-120 145 0t140 0m-29 4 30-5-2 30\"/><text x=\"917\" y=\"238\" class=\"display\">Em casa</text><text x=\"610\" y=\"361\" class=\"label\">Apropriação</text></svg><footer><span class=\"short-cite\">(Silva, 2025; Charlot, 2022; Reis; Melin, 2025)</span><span>13 / 20</span></footer></main>",
       "notes": [
         {
           "label": "Fala-chave",
           "text": "A nota de uma disciplina poderia registrar um desempenho. A história de Nísia permite saber onde ela percebe uma mudança em si. A filha passa a aparecer como alguém cuja vontade merece ser ouvida. A relação com o saber se torna visível numa relação com outra pessoa."
         },
         {
+          "label": "Desenvolvimento",
+          "text": "Nísia reconhece um efeito da formação na maneira de escutar os desejos da filha. É um dos momentos em que a dissertação mostra o que se aprende ao permanecer. Reis e Melin (2025) ajudam a perceber essa apropriação: o saber da formação ganha relevância quando a estudante consegue usá-lo para interpretar uma situação e agir de outro modo."
+        },
+        {
           "label": "Exemplo e interpretação",
-          "text": "Reis e Melin chamam atenção para estudantes que conseguem cumprir expectativas acadêmicas sem necessariamente se apropriar dos conteúdos. O caso de Nísia abre o movimento complementar: ela própria reconhece fora da universidade um uso daquilo que aprendeu nela. É uma aproximação interpretativa do grupo."
+          "text": "Reis e Melin (2025) chamam atenção para estudantes que conseguem cumprir expectativas acadêmicas sem necessariamente se apropriar dos conteúdos. O caso de Nísia abre o movimento complementar: ela própria reconhece fora da universidade um uso daquilo que aprendeu nela. É uma aproximação interpretativa do grupo."
         },
         {
           "label": "Leituras mobilizadas",
@@ -299,18 +311,22 @@
     },
     {
       "id": "permanencia-14",
-      "title": "O modo de ouvir muda o que aparece",
+      "title": "O dispositivo muda o relato",
       "section": "Diálogo entre os referenciais do estudo e os do seminário",
       "presenter": "André · Tópico 4 · Diálogo entre os referenciais do estudo e os do seminário",
-      "html": "<main class=\"argument mint\"><h1>O modo de ouvir muda o que aparece</h1><div class=\"argument-body\"><p>Silva acompanha o que as estudantes elaboram em entrevistas. No capítulo 4 de Chagas, blogs, imagens e conversas permitem que os jovens retomem e transformem suas narrativas.</p><p>Os dois trabalhos perguntam pelos sentidos da vida universitária. Cada dispositivo oferece condições distintas para alguém rever o que disse sobre si.</p></div><footer><span class=\"short-cite\">(Silva, 2025; Chagas, 2026; Reis, 2025)</span><span>14 / 20</span></footer></main>",
+      "html": "<main class=\"projector mint\"><h1>O dispositivo muda o relato</h1><p class=\"caption\">Cada forma de expressão abre uma ocasião para interpretar o vivido.</p><svg class=\"plate\" viewBox=\"0 0 1400 440\" role=\"img\" aria-label=\"Em Silva há entrevistas; em Chagas também há blogs, imagens e conversas.\"><text x=\"90\" y=\"123\" class=\"label\">Silva (2025)</text><text x=\"90\" y=\"223\" class=\"display\">Entrevista</text><path class=\"faint\" d=\"M610 96v235\"/><text x=\"705\" y=\"123\" class=\"label\">Chagas (2026)</text><text x=\"705\" y=\"222\" class=\"mid\">Blogs · imagens</text><text x=\"705\" y=\"292\" class=\"mid\">Conversas</text></svg><footer><span class=\"short-cite\">(Silva, 2025; Chagas, 2026; Reis, 2025)</span><span>14 / 20</span></footer></main>",
       "notes": [
         {
           "label": "Fala-chave",
-          "text": "Chagas analisa trajetórias de jovens LGBTQIAPN+ em outro estudo. No ateliê, Marina escolhe cores da bandeira de Alagoas para um tríptico e liga o pertencimento ao estado à possibilidade de construir outro caminho para si. Uma decisão de cor passa a participar da narrativa. Os capítulos 1 e 6 de Reis ajudam a pensar por que diferentes linguagens e ocasiões de retorno produzem materiais interpretativos distintos."
+          "text": "Chagas (2026) analisa trajetórias de jovens LGBTQIAPN+ em outro estudo. No ateliê, Marina escolhe cores da bandeira de Alagoas para um tríptico e liga o pertencimento ao estado à possibilidade de construir outro caminho para si. Uma decisão de cor passa a participar da narrativa. Os capítulos 1 e 6 de Reis (2025) ajudam a pensar por que diferentes linguagens e ocasiões de retorno produzem materiais interpretativos distintos."
+        },
+        {
+          "label": "Desenvolvimento",
+          "text": "Silva acompanha o que as estudantes elaboram em entrevistas. No capítulo 4 de Chagas (2026), blogs, imagens e conversas permitem que os jovens retomem e transformem suas narrativas. Os dois trabalhos perguntam pelos sentidos da vida universitária. Cada dispositivo oferece condições distintas para alguém rever o que disse sobre si."
         },
         {
           "label": "Exemplo e interpretação",
-          "text": "Na dissertação de Silva, uma lembrança de Nísia reaparece articulada à sua formação na entrevista. Em Chagas, o mesmo jovem pode revisitar sua história em outros suportes. A comparação esclarece o que cada dispositivo torna observável. Os achados sobre os jovens de Chagas não se transferem às mães da Pedagogia."
+          "text": "Na dissertação de Silva, uma lembrança de Nísia reaparece articulada à sua formação na entrevista. Em Chagas (2026), o mesmo jovem pode revisitar sua história em outros suportes. A comparação esclarece o que cada dispositivo torna observável. Os achados sobre os jovens de Chagas (2026) não se transferem às mães da Pedagogia."
         },
         {
           "label": "Passagem para Rute",
@@ -324,18 +340,22 @@
     },
     {
       "id": "permanencia-15",
-      "title": "Ler depois que os filhos dormem",
+      "title": "Depois que os filhos dormem",
       "section": "Considerações do grupo sobre o trabalho",
       "presenter": "Rute · Tópico 5 · Considerações do grupo sobre o trabalho",
-      "html": "<main class=\"argument yellow\"><h1>Ler depois que os filhos dormem</h1><div class=\"argument-body\"><p>O que mais nos incomoda na história de Anália é a facilidade com que chamaríamos de dedicação aquilo que lhe custou parte da noite.</p><p>Reconhecemos sua escolha de seguir estudando. Também queremos saber por que, tantas vezes, o tempo que sobra para a mãe é o único tempo que o curso pode contar como disponível.</p></div><footer><span class=\"short-cite\">(Silva, 2025; Delory-Momberger, 2021)</span><span>15 / 20</span></footer></main>",
+      "html": "<main class=\"projector yellow\"><h1>Depois que os filhos dormem</h1><p class=\"caption\">Chamamos de dedicação. Quanto da noite de Anália esse elogio esconde?</p><svg class=\"plate\" viewBox=\"0 0 1400 440\" role=\"img\" aria-label=\"Um marcador de livro atravessa a noite.\"><path class=\"\" d=\"M485 313q100-45 210 10 125-60 226-24 M485 290q100-46 210 9 125-59 226-23 M695 300v23\"/><path class=\"accent\" d=\"M765 260v81l24-15 25 15v-98\"/><path class=\"\" d=\"M981 58c-45 69 18 142 86 104-63 89-167 11-86-104z\"/></svg><footer><span class=\"short-cite\">(Silva, 2025; Delory-Momberger, 2021)</span><span>15 / 20</span></footer></main>",
       "notes": [
         {
           "label": "Fala-chave",
           "text": "Quando Anália diz que à noite consegue ler sem interrupção, ela nos ensina algo sobre o estudo: acompanhar um argumento exige certa continuidade. Se a gente termina a história elogiando sua capacidade de se organizar, o curso desaparece da explicação. Nossa posição é que ele também precisa responder pelas condições em que pede que as pessoas estudem."
         },
         {
+          "label": "Desenvolvimento",
+          "text": "O que mais nos incomoda na história de Anália é a facilidade com que chamaríamos de dedicação aquilo que lhe custou parte da noite. Reconhecemos sua escolha de seguir estudando. Também queremos saber por que, tantas vezes, o tempo que sobra para a mãe é o único tempo que o curso pode contar como disponível."
+        },
+        {
           "label": "Exemplo e interpretação",
-          "text": "Delory-Momberger discute a expectativa social de que cada pessoa construa e justifique a própria trajetória. É dessa discussão que tiramos uma cautela para nossa leitura: valorizar a autoria de Anália sem transformar sua tática em obrigação para todas as mães. Essa é nossa interpretação, e não uma fala atribuída à participante."
+          "text": "Delory-Momberger (2021) discute a expectativa social de que cada pessoa construa e justifique a própria trajetória. É dessa discussão que tiramos uma cautela para nossa leitura: valorizar a autoria de Anália sem transformar sua tática em obrigação para todas as mães. Essa é nossa interpretação, e não uma fala atribuída à participante."
         },
         {
           "label": "Leituras mobilizadas",
@@ -348,15 +368,19 @@
       "title": "O curso também precisa aprender",
       "section": "Considerações do grupo sobre o trabalho",
       "presenter": "Rute · Tópico 5 · Considerações do grupo sobre o trabalho",
-      "html": "<main class=\"argument blue\"><h1>O curso também precisa aprender</h1><div class=\"argument-body\"><p>Numa licenciatura que ensina a pensar a infância, uma estudante ouviu que deveria sair da sala com o filho. Para nós, essa é a contradição mais difícil de contornar.</p><p>Defendemos que o colegiado construa com as estudantes um acordo de acolhimento e acompanhe se elas conseguem participar das aulas, dos projetos e dos estágios quando o cuidado combinado falha.</p></div><footer><span class=\"short-cite\">(Silva, 2025; Reis; Silva, 2026)</span><span>16 / 20</span></footer></main>",
+      "html": "<main class=\"projector blue\"><h1>O curso também precisa aprender</h1><p class=\"caption\">Defendemos um acordo de acolhimento construído com as estudantes.</p><svg class=\"plate\" viewBox=\"0 0 1400 440\" role=\"img\" aria-label=\"Do acordo à avaliação da participação nas aulas, nos projetos e nos estágios.\"><path class=\"accent\" d=\"M150 208h991\"/><circle cx=\"150\" cy=\"208\" r=\"12\" class=\"dot\"/><text x=\"138\" y=\"268\" class=\"label\">Acordo</text><circle cx=\"600\" cy=\"208\" r=\"12\" class=\"dot\"/><text x=\"588\" y=\"268\" class=\"label\">Participação</text><circle cx=\"1140\" cy=\"208\" r=\"12\" class=\"dot\"/><text x=\"1128\" y=\"268\" class=\"label\">Avaliação</text><text x=\"456\" y=\"120\" class=\"label\">Aulas · projetos · estágios</text></svg><footer><span class=\"short-cite\">(Silva, 2025; Reis; Silva, 2026)</span><span>16 / 20</span></footer></main>",
       "notes": [
         {
           "label": "Fala-chave",
           "text": "A proposta do colegiado é nossa. Ela nasce do contraste entre o atendimento integral que ajudou Anália e a situação em que lhe pediram para sair. A existência de um serviço e a possibilidade de participar da aula se decidem em lugares diferentes. A universidade pode agir sobre ambos. Também vale lembrar Nísia: quando a informação sobre o auxílio chega tarde, o benefício pode existir no papel por toda a trajetória da estudante sem ter feito diferença nela."
         },
         {
+          "label": "Desenvolvimento",
+          "text": "Numa licenciatura que ensina a pensar a infância, uma estudante ouviu que deveria sair da sala com o filho. Para nós, essa é a contradição mais difícil de contornar. Defendemos que o colegiado construa com as estudantes um acordo de acolhimento e acompanhe se elas conseguem participar das aulas, dos projetos e dos estágios quando o cuidado combinado falha."
+        },
+        {
           "label": "Exemplo e interpretação",
-          "text": "Em outro estudo com jovens da Pedagogia, Reis e Silva mostram como trabalho, deslocamentos e poucas bolsas limitam a participação além da sala. Isso amplia nosso critério: ao avaliar uma política, ouviríamos as estudantes sobre o que passaram a conseguir fazer, inclusive aceitar um convite para um projeto. Para nós, essa mudança diz mais sobre permanência do que uma matrícula isolada."
+          "text": "Em outro estudo com jovens da Pedagogia, Reis e Silva (2026) mostram como trabalho, deslocamentos e poucas bolsas limitam a participação além da sala. Isso amplia nosso critério: ao avaliar uma política, ouviríamos as estudantes sobre o que passaram a conseguir fazer, inclusive aceitar um convite para um projeto. Para nós, essa mudança diz mais sobre permanência do que uma matrícula isolada."
         },
         {
           "label": "Se houver tempo para a turma",
@@ -371,7 +395,7 @@
     {
       "id": "permanencia-17",
       "section": "Leitura indicada",
-      "title": "Onde ler as histórias",
+      "title": "Leitura para a turma",
       "presenter": "Rute · Leitura indicada",
       "notes": [
         {
@@ -387,7 +411,7 @@
           "text": "Silva (2025), p. 65–109."
         }
       ],
-      "html": "<main class=\"scene flip peach\" data-page=\"s15\"><div class=\"copy\"><h1>Voltem às vozes das estudantes</h1><p>Leiam “Algumas reflexões”, p. 102–109. Para acompanhar uma trajetória inteira: Nísia, p. 65–81; Bertha, p. 81–92; Anália, p. 92–102.</p></div><figure><svg role=\"img\" aria-label=\"Marcador de leitura das páginas 102 a 109.\" viewBox=\"0 0 600 540\"><path d=\"M136 86h315v337H136z\"/><path class=\"accent\" d=\"M357 86v111l28-21 28 21V86\"/><text x=\"169\" y=\"299\">102–109</text></svg></figure><footer><span class=\"short-cite\">(Silva, 2025)</span><span>17 / 20</span></footer></main>"
+      "html": "<main class=\"projector peach\"><h1>Leitura para a turma</h1><p class=\"caption\">Seção 4.2.2 · Algumas reflexões</p><svg class=\"plate\" viewBox=\"0 0 1400 440\" role=\"img\" aria-label=\"O trecho indicado vai da página 102 à página 109.\"><text x=\"172\" y=\"260\" class=\"huge\">102</text><path class=\"accent\" d=\"M527 208h341m-25-25 26 25-26 25\"/><text x=\"919\" y=\"260\" class=\"huge\">109</text></svg><footer><span class=\"short-cite\">(Silva, 2025)</span><span>17 / 20</span></footer></main>"
     },
     {
       "title": "Referências · 1",
