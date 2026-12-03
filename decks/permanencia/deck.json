@@ -11,6 +11,10 @@
       "presenter": "Roteiro do seminário",
       "notes": [
         {
+          "label": "Condução",
+          "text": "Apresente a autora e a orientadora Rosemeire Reis. As ilustrações são cenas interpretativas. Os nomes usados são os pseudônimos da pesquisa."
+        },
+        {
           "label": "Para apresentar",
           "text": "Convide a turma a imaginar o que precisou acontecer antes de uma estudante responder à chamada. Ouça uma hipótese e guarde-a para o fechamento."
         },
@@ -19,14 +23,18 @@
           "text": "Silva (2025), p. 10–16. Os nomes das participantes são pseudônimos da dissertação."
         }
       ],
-      "html": "<main class=\"focus\"><header><span>Abertura</span><span>PPGE / UFAL</span></header><div class=\"content\"><h1>Permanecer na Pedagogia</h1><div class=\"spread\"><p class=\"lead\">O que a lista de presença deixa de fora?</p><p class=\"body\">Uma leitura de Permanência de jovens-mães-estudantes no curso de Pedagogia: narrativas, adversidades e enfrentamentos.</p></div><aside>Lara Jordana Lima da Silva · Mestrado em Educação · UFAL · 2025</aside></div><footer><span>Silva (2025), p. 10–16</span><span>1 / 15</span></footer></main>"
+      "html": "<main class=\"scene blue\" data-page=\"s1\"><div class=\"copy\"><div class=\"kicker\">Seminário · PPGE / UFAL</div><h1>Permanecer<br>na Pedagogia</h1><p>Três jovens-mães-estudantes e os caminhos que construíram para continuar.<br><small>Lara Jordana Lima da Silva · Mestrado em Educação · 2025</small></p></div><figure><img src=\"media/ponto.webp\" alt=\"Ilustração de uma mulher e uma criança esperando o ônibus.\"></figure><footer><span>Silva (2025), p. 10–16</span><span>01 / 15</span></footer></main>"
     },
     {
       "id": "permanencia-2",
       "section": "1 · A pesquisa",
-      "title": "Antes de a aula começar",
+      "title": "Antes da chamada",
       "presenter": "Roteiro do seminário",
       "notes": [
+        {
+          "label": "Condução",
+          "text": "Peça à turma duas hipóteses antes de clicar. Depois da revelação, retome um detalhe que apareceu nas respostas. Passe da cena à pergunta da pesquisa."
+        },
         {
           "label": "Para apresentar",
           "text": "Apresente a cena como uma paráfrase. A autora chegou ao tema pela convivência com estudantes que levavam seus filhos ao CEDU. A fala de Anália dá concretude a essa observação inicial."
@@ -36,14 +44,18 @@
           "text": "Silva (2025), p. 92–105. Os nomes das participantes são pseudônimos da dissertação."
         }
       ],
-      "html": "<main class=\"reading\"><header><span>1 · A pesquisa</span><span>PPGE / UFAL</span></header><div class=\"content\"><h1>Antes de a aula começar</h1><div class=\"spread\"><p class=\"lead\">Anália narra um trajeto de ônibus com duas crianças e três bolsas para conseguir assistir à aula.</p><p class=\"body\">O registro da frequência guarda a chegada. A entrevista permite conhecer o trabalho de cuidado que tornou aquela presença possível.</p></div><aside>Em que momento começa o esforço para permanecer?</aside></div><footer><span>Silva (2025), p. 92–105</span><span>2 / 15</span></footer></main>"
+      "html": "<main class=\"scene cream\" data-page=\"s2\"><div class=\"copy\"><div class=\"kicker\">Conversa de abertura</div><h1>O que aconteceu antes da chamada?</h1><p>Olhem a cena. O que precisou ser organizado para essa estudante chegar à aula?</p><div class=\"choices\"><button type=\"button\" data-pick=\"cena\" aria-controls=\"s2-cena\" aria-expanded=\"false\">Ouvir a turma e revelar a cena</button></div><div class=\"responses\" aria-live=\"polite\"><div class=\"response\" data-reply=\"cena\" id=\"s2-cena\" hidden>Anália conta que pegou o ônibus com duas crianças e três bolsas para assistir à aula.</div></div></div><figure><img src=\"media/ponto.webp\" alt=\"Ilustração de uma mulher e uma criança esperando o ônibus.\"></figure><footer><span>Silva (2025), p. 92–105</span><span>02 / 15</span></footer></main>"
     },
     {
       "id": "permanencia-3",
       "section": "2 · Questão e objetivos",
-      "title": "Duas perguntas orientam a escuta",
+      "title": "A pergunta da pesquisa",
       "presenter": "Roteiro do seminário",
       "notes": [
+        {
+          "label": "Condução",
+          "text": "A pergunta nasce da convivência da pesquisadora com colegas que levavam os filhos às aulas. Enuncie o objetivo geral de compreender, pelas narrativas, como permanecem estudando."
+        },
         {
           "label": "Para apresentar",
           "text": "Situação-limite designa um obstáculo histórico e concreto. Tática designa uma ação possível nas condições disponíveis. Dê o exemplo de reservar as horas depois que as crianças dormem para ler com continuidade."
@@ -53,14 +65,18 @@
           "text": "Silva (2025), p. 14–15. Os nomes das participantes são pseudônimos da dissertação."
         }
       ],
-      "html": "<main class=\"reading\"><header><span>2 · Questão e objetivos</span><span>PPGE / UFAL</span></header><div class=\"content\"><h1>Duas perguntas orientam a escuta</h1><div class=\"spread\"><p class=\"lead\">Que situações-limite as jovens encontram no curso? Que táticas mobilizam para continuar?</p><p class=\"body\">O objetivo geral foi compreender, pelas narrativas orais, como as jovens-mães-estudantes permanecem na Pedagogia da UFAL.</p></div><aside>Três objetivos específicos: mapear estudos, interpretar trajetórias e sistematizar propostas das estudantes.</aside></div><footer><span>Silva (2025), p. 14–15</span><span>3 / 15</span></footer></main>"
+      "html": "<main class=\"scene flip peach\" data-page=\"s3\"><div class=\"copy\"><div class=\"kicker\">1 · A pesquisa</div><h1>Como elas conseguem continuar?</h1><p>Que situações-limite as jovens-mães-estudantes encontram na Pedagogia da UFAL? Que táticas mobilizam para permanecer no curso?</p></div><figure><img src=\"media/caderno.webp\" alt=\"Ilustração de um caderno ao lado de um brinquedo, uma chave e uma passagem.\"></figure><footer><span>Silva (2025), p. 14–15</span><span>03 / 15</span></footer></main>"
     },
     {
       "id": "permanencia-4",
       "section": "2 · Percurso metodológico",
-      "title": "Da produção acadêmica à escuta",
+      "title": "O desenho da pesquisa",
       "presenter": "Roteiro do seminário",
       "notes": [
+        {
+          "label": "Condução",
+          "text": "Aponte para os dois primeiros números e explique o recorte. Cinco dos vinte trabalhos foram aprofundados. O terceiro número se refere a pessoas. O convite foi realizado em sala e a greve levou à realização das entrevistas on-line."
+        },
         {
           "label": "Para apresentar",
           "text": "Os números correspondem a materiais diferentes. Vinte e cinco não devem ser somados: cinco é o subconjunto das vinte produções. As três estudantes constituem o campo empírico."
@@ -70,14 +86,18 @@
           "text": "Silva (2025), p. 41–49, 50–52. Os nomes das participantes são pseudônimos da dissertação."
         }
       ],
-      "html": "<main class=\"reading\"><header><span>2 · Percurso metodológico</span><span>PPGE / UFAL</span></header><div class=\"content\"><h1>Da produção acadêmica à escuta</h1><div class=\"spread\"><p class=\"lead\">20 produções localizadas → 5 aprofundadas</p><p class=\"body\">O levantamento de 2020 a 2023 selecionou trabalhos sobre Pedagogia em universidades federais. As fichas compararam problemas, métodos e resultados.</p></div><aside>3 voluntárias do 5º ao 9º período participaram de entrevistas biográficas pelo Google Meet durante a greve.</aside></div><footer><span>Silva (2025), p. 41–49, 50–52</span><span>4 / 15</span></footer></main>"
+      "html": "<main class=\"methods cream\" data-page=\"s4\"><div class=\"kicker\">2 · Objetivos e método</div><h1>Da busca à escuta</h1><div class=\"numbers\"><section><strong>20</strong><h2>produções localizadas</h2><p>Levantamento de 2020 a 2023 sobre maternidade e universidade.</p></section><section><strong>5</strong><h2>trabalhos aprofundados</h2><p>Recorte de Pedagogia em universidades federais.</p></section><section><strong>3</strong><h2>estudantes entrevistadas</h2><p>Voluntárias do 5º ao 9º período. Entrevistas pelo Google Meet.</p></section></div><p>A autora mapeou estudos, interpretou trajetórias e reuniu propostas das estudantes.</p><footer><span>Silva (2025), p. 14–15, 41–52</span><span>04 / 15</span></footer></main>"
     },
     {
       "id": "permanencia-5",
       "section": "2 · Análise",
-      "title": "Como se lê uma narrativa?",
+      "title": "Como a história vira análise?",
       "presenter": "Roteiro do seminário",
       "notes": [
+        {
+          "label": "Condução",
+          "text": "Explique motivos recorrentes e gestão biográfica dos motivos. A transcrição e a primeira análise foram enviadas às participantes. O segundo encontro de restituição previsto não ocorreu."
+        },
         {
           "label": "Para apresentar",
           "text": "Mostre a diferença entre localizar a fragmentação do tempo como tema recorrente e examinar a decisão de reorganizar as disciplinas. A segunda operação ajuda a compreender a ação da estudante."
@@ -87,14 +107,18 @@
           "text": "Silva (2025), p. 44–49. Os nomes das participantes são pseudônimos da dissertação."
         }
       ],
-      "html": "<main class=\"reading\"><header><span>2 · Análise</span><span>PPGE / UFAL</span></header><div class=\"content\"><h1>Como se lê uma narrativa?</h1><div class=\"spread\"><p class=\"lead\">Primeiro, a autora reconstrói cada trajetória. Depois, aproxima questões compartilhadas.</p><p class=\"body\">Motivos recorrentes são temas que voltam e organizam o relato. A gestão desses motivos aparece nas escolhas e negociações diante das condições de vida.</p></div><aside>A devolução foi escrita. O segundo encontro previsto para discutir a interpretação não ocorreu.</aside></div><footer><span>Silva (2025), p. 44–49</span><span>5 / 15</span></footer></main>"
+      "html": "<main class=\"scene flip pink\" data-page=\"s5\"><div class=\"copy\"><div class=\"kicker\">2 · Pesquisa biográfica</div><h1>Como ler uma história de vida?</h1><p>Que questão retorna quando uma estudante conta o seu dia? O que ela faz diante dessa questão?</p><div class=\"choices\"><button type=\"button\" data-pick=\"ler\" aria-controls=\"s5-ler\" aria-expanded=\"false\">Ver o percurso da análise</button></div><div class=\"responses\" aria-live=\"polite\"><div class=\"response\" data-reply=\"ler\" id=\"s5-ler\" hidden>A autora identifica os motivos recorrentes em cada história e como a jovem lida com eles. Depois, aproxima as três trajetórias.</div></div></div><figure><img src=\"media/caderno.webp\" alt=\"Ilustração de um caderno ao lado de um brinquedo, uma chave e uma passagem.\"></figure><footer><span>Silva (2025), p. 44–49</span><span>05 / 15</span></footer></main>"
     },
     {
       "id": "permanencia-6",
       "section": "2 · Trajetórias",
-      "title": "Nísia",
+      "title": "Nísia · Escutar a filha",
       "presenter": "Roteiro do seminário",
       "notes": [
+        {
+          "label": "Condução",
+          "text": "Pergunte qual aprendizagem aparece fora da sala de aula. Mencione também que Nísia soube do auxílio-creche quando a filha já completava seis anos. O momento em que a informação chega faz parte do problema de acesso."
+        },
         {
           "label": "Para apresentar",
           "text": "A trajetória articula uma transformação formativa e uma barreira de informação. Convide a turma a observar como uma mesma narrativa permite discutir aprendizagem e assistência estudantil."
@@ -104,14 +128,18 @@
           "text": "Silva (2025), p. 65–81, 103, 113. Os nomes das participantes são pseudônimos da dissertação."
         }
       ],
-      "html": "<main class=\"portrait\"><header><span>2 · Trajetórias</span><span>PPGE / UFAL</span></header><div class=\"content\"><h1>Nísia</h1><div class=\"spread\"><p class=\"lead\">Aprender a escutar a filha</p><p class=\"body\">Nísia relaciona a formação em Pedagogia à mudança no modo de reconhecer as vontades da filha. O que aprende na universidade repercute na relação entre as duas.</p></div><aside>Ela soube do auxílio-creche quando a filha já completava seis anos. Quando a informação chega também importa.</aside></div><footer><span>Silva (2025), p. 65–81, 103, 113</span><span>6 / 15</span></footer></main>"
+      "html": "<main class=\"scene mint\" data-page=\"s6\"><div class=\"copy\"><div class=\"kicker\">2 · Uma trajetória</div><h1>Nísia</h1><p>Na Pedagogia, Nísia passou a prestar mais atenção às vontades da filha. Ela reconhece na relação entre as duas algo que aprendeu na universidade.</p></div><figure><img src=\"media/escuta.webp\" alt=\"Ilustração de uma mulher abaixada para escutar uma criança.\"></figure><footer><span>Silva (2025), p. 65–81, 103</span><span>06 / 15</span></footer></main>"
     },
     {
       "id": "permanencia-7",
       "section": "2 · Trajetórias",
-      "title": "Bertha",
+      "title": "Bertha · Ser convidada",
       "presenter": "Roteiro do seminário",
       "notes": [
+        {
+          "label": "Condução",
+          "text": "Bertha sugeriu reunir as mães da Pedagogia. Pergunte o que um convite pode mudar na percepção de alguém sobre seu lugar na universidade."
+        },
         {
           "label": "Para apresentar",
           "text": "Destaque a autoria da proposta de um grupo de mães. O convite docente também é um exemplo preciso de permanência simbólica, pois reconhece a estudante como alguém que pode participar da vida acadêmica."
@@ -121,14 +149,18 @@
           "text": "Silva (2025), p. 81–92, 104–106, 114. Os nomes das participantes são pseudônimos da dissertação."
         }
       ],
-      "html": "<main class=\"portrait\"><header><span>2 · Trajetórias</span><span>PPGE / UFAL</span></header><div class=\"content\"><h1>Bertha</h1><div class=\"spread\"><p class=\"lead\">Ser lembrada para participar</p><p class=\"body\">Bertha retomou os estudos pela EJA. Na universidade, o convite de uma professora ganha peso em uma trajetória em que ela raramente se sentia vista.</p></div><aside>Sua proposta de reunir mães do curso transforma a experiência de isolamento em uma questão coletiva.</aside></div><footer><span>Silva (2025), p. 81–92, 104–106, 114</span><span>7 / 15</span></footer></main>"
+      "html": "<main class=\"scene flip peach\" data-page=\"s7\"><div class=\"copy\"><div class=\"kicker\">2 · Uma trajetória</div><h1>Bertha</h1><p>Depois de retomar os estudos pela EJA, Bertha chegou à federal. Ela se lembra da professora que a convidou a participar quando ainda se sentia pouco vista no curso.</p></div><figure><img src=\"media/convite.webp\" alt=\"Ilustração de uma conversa entre uma estudante e uma professora.\"></figure><footer><span>Silva (2025), p. 81–92, 104–106, 114</span><span>07 / 15</span></footer></main>"
     },
     {
       "id": "permanencia-8",
       "section": "2 · Trajetórias",
-      "title": "Anália",
+      "title": "Anália · Tempo para ler",
       "presenter": "Roteiro do seminário",
       "notes": [
+        {
+          "label": "Condução",
+          "text": "Diferencie o trabalho que ela reorganiza individualmente e o tempo que um serviço institucional ajuda a disponibilizar. Retome a cena da abertura."
+        },
         {
           "label": "Para apresentar",
           "text": "Volte à cena da abertura. A rotina descrita evidencia a diferença entre alguns minutos dispersos e o tempo de concentração que um texto exige. O atendimento infantil altera essa equação."
@@ -138,14 +170,18 @@
           "text": "Silva (2025), p. 92–105. Os nomes das participantes são pseudônimos da dissertação."
         }
       ],
-      "html": "<main class=\"portrait\"><header><span>2 · Trajetórias</span><span>PPGE / UFAL</span></header><div class=\"content\"><h1>Anália</h1><div class=\"spread\"><p class=\"lead\">Conseguir tempo contínuo para ler</p><p class=\"body\">Durante o dia, as tarefas de cuidado interrompiam a leitura. Anália passou a estudar à noite, depois que os filhos dormiam, e organizou um fluxo próprio de disciplinas.</p></div><aside>O atendimento infantil em período integral mudou as condições concretas de estudar e trabalhar.</aside></div><footer><span>Silva (2025), p. 92–105</span><span>8 / 15</span></footer></main>"
+      "html": "<main class=\"scene blue\" data-page=\"s8\"><div class=\"copy\"><div class=\"kicker\">2 · Uma trajetória</div><h1>Anália</h1><p>De dia, o cuidado interrompia a leitura. Depois que os filhos dormiam, Anália conseguia acompanhar um texto por mais tempo. O atendimento infantil em período integral também mudou sua rotina.</p></div><figure><img src=\"media/noite.webp\" alt=\"Ilustração de uma estudante lendo à luz de uma luminária enquanto as crianças dormem.\"></figure><footer><span>Silva (2025), p. 92–105</span><span>08 / 15</span></footer></main>"
     },
     {
       "id": "permanencia-9",
       "section": "2 · Resultados",
-      "title": "O que atravessa as três histórias?",
+      "title": "O que se repete?",
       "presenter": "Roteiro do seminário",
       "notes": [
+        {
+          "label": "Condução",
+          "text": "Peça que a turma escolha uma das três palavras. Abra as três, uma de cada vez, ligando cada tema a um episódio. Os cinco eixos da dissertação estão reunidos nessas três entradas para facilitar a conversa."
+        },
         {
           "label": "Para apresentar",
           "text": "Nomeie os cinco eixos: maternidade como desafio e força, conflito de responsabilidades e insuficiência do apoio institucional, redes de apoio, processos identitários e projetos de futuro. Retome uma diferença entre as participantes."
@@ -155,14 +191,18 @@
           "text": "Silva (2025), p. 102–109. Os nomes das participantes são pseudônimos da dissertação."
         }
       ],
-      "html": "<main class=\"reading\"><header><span>2 · Resultados</span><span>PPGE / UFAL</span></header><div class=\"content\"><h1>O que atravessa as três histórias?</h1><div class=\"spread\"><p class=\"lead\">A maternidade aparece como desafio e força. O cuidado disputa tempo com o trabalho e a graduação. Redes de apoio tornam a presença possível.</p><p class=\"body\">As jovens também reelaboram expectativas sobre si e atribuem à graduação um lugar em seus projetos de futuro.</p></div><aside>Cinco eixos atravessam o conjunto, com sentidos próprios em cada trajetória.</aside></div><footer><span>Silva (2025), p. 102–109</span><span>9 / 15</span></footer></main>"
+      "html": "<main class=\"scene cream\" data-page=\"s9\"><div class=\"copy\"><div class=\"kicker\">2 · Resultados</div><h1>O que atravessa as três histórias?</h1><p>Escolham por onde começar.</p><div class=\"choices\"><button type=\"button\" data-pick=\"cuidado\" aria-controls=\"s9-cuidado\" aria-expanded=\"false\">Cuidado</button><button type=\"button\" data-pick=\"rede\" aria-controls=\"s9-rede\" aria-expanded=\"false\">Apoio</button><button type=\"button\" data-pick=\"futuro\" aria-controls=\"s9-futuro\" aria-expanded=\"false\">Futuro</button></div><div class=\"responses\" aria-live=\"polite\"><div class=\"response\" data-reply=\"cuidado\" id=\"s9-cuidado\" hidden>A maternidade traz dificuldades e também dá força a projetos. Responsabilidades concorrem pelo mesmo tempo.</div><div class=\"response\" data-reply=\"rede\" id=\"s9-rede\" hidden>Familiares, vizinhos, colegas e docentes sustentam a permanência. A disponibilidade desse apoio varia.</div><div class=\"response\" data-reply=\"futuro\" id=\"s9-futuro\" hidden>As jovens revêm expectativas sobre quem podem ser e atribuem à formação um lugar no futuro que desejam.</div></div></div><figure><img src=\"media/roda.webp\" alt=\"Ilustração de estudantes conversando em roda no campus.\"></figure><footer><span>Silva (2025), p. 102–109</span><span>09 / 15</span></footer></main>"
     },
     {
       "id": "permanencia-10",
       "section": "3 · Coerência e limites",
-      "title": "O que três trajetórias permitem afirmar?",
+      "title": "O alcance da pesquisa",
       "presenter": "Grupo",
       "notes": [
+        {
+          "label": "Condução",
+          "text": "Peça uma justificativa de cada lado antes de clicar. O limite decorre de quem pôde participar e do tipo de pergunta. Retome a redução de seis participantes previstas para três e a adaptação da restituição."
+        },
         {
           "label": "Para apresentar",
           "text": "O limite decorre da relação entre a pergunta e quem pôde ser ouvida. A pesquisa permite interpretar como essas jovens permaneceram. Para falar de frequência dos obstáculos ou cobertura dos auxílios, precisaríamos de outro desenho."
@@ -172,14 +212,18 @@
           "text": "Silva (2025), p. 46–49, 110–115. Os nomes das participantes são pseudônimos da dissertação."
         }
       ],
-      "html": "<main class=\"reading\"><header><span>3 · Coerência e limites</span><span>PPGE / UFAL</span></header><div class=\"content\"><h1>O que três trajetórias permitem afirmar?</h1><div class=\"spread\"><p class=\"lead\">A pergunta investiga sentidos e táticas. A análise de cada história antes da comparação preserva o que cada jovem atribui à experiência.</p><p class=\"body\">As voluntárias estavam matriculadas. As trajetórias de quem deixou definitivamente o curso antes do convite ficam fora do recorte.</p></div><aside>A redução de seis participantes previstas para três e a devolução escrita delimitam o alcance da análise.</aside></div><footer><span>Silva (2025), p. 46–49, 110–115</span><span>10 / 15</span></footer></main>"
+      "html": "<main class=\"workshop pink\" data-page=\"s10\"><div class=\"kicker\">3 · Coerência e limites</div><h1>Qual pergunta essas entrevistas ajudam a responder?</h1><p>A turma escolhe uma opção. Clique para discutir.</p><div class=\"choices\"><button type=\"button\" data-pick=\"sentido\" aria-controls=\"s10-sentido\" aria-expanded=\"false\">Que sentido estudar tem para essas jovens?</button><button type=\"button\" data-pick=\"evasao\" aria-controls=\"s10-evasao\" aria-expanded=\"false\">Quantas mães deixaram o curso?</button></div><div class=\"responses\" aria-live=\"polite\"><div class=\"response\" data-reply=\"sentido\" id=\"s10-sentido\" hidden>Sim. As narrativas mostram como as três participantes interpretam a experiência de continuar estudando.</div><div class=\"response\" data-reply=\"evasao\" id=\"s10-evasao\" hidden>Essa pergunta exigiria outros dados. As entrevistadas estavam matriculadas quando receberam o convite.</div></div><footer><span>Silva (2025), p. 46–49, 110–115</span><span>10 / 15</span></footer></main>"
     },
     {
       "id": "permanencia-11",
       "section": "4 · Diálogo com o seminário",
-      "title": "Narrar também é interpretar",
+      "title": "Dar forma ao vivido",
       "presenter": "Grupo",
       "notes": [
+        {
+          "label": "Condução",
+          "text": "Convide a turma a pensar no que a lista cronológica perderia. A escuta em diálogo, discutida por Rosemeire Reis, ajuda a explicar por que a devolução às participantes interessa à pesquisa."
+        },
         {
           "label": "Para apresentar",
           "text": "Dê à turma alguns segundos para pensar. A ordem, os episódios escolhidos e o peso conferido a um convite são parte do material de análise."
@@ -189,14 +233,18 @@
           "text": "Silva (2025), p. 43–49, 81–92. Os nomes das participantes são pseudônimos da dissertação."
         }
       ],
-      "html": "<main class=\"reading\"><header><span>4 · Diálogo com o seminário</span><span>PPGE / UFAL</span></header><div class=\"content\"><h1>Narrar também é interpretar</h1><div class=\"spread\"><p class=\"lead\">Com Delory-Momberger, narrar envolve relacionar acontecimentos e dar forma ao vivido. Com Rosemeire Reis, a entrevista abre espaço para interpretar essa experiência em diálogo.</p><p class=\"body\">Na trajetória de Bertha, retorno à escola e ingresso na universidade ganham sentido quando ela os articula à pessoa que passou a reconhecer em si.</p></div><aside>O que se perderia se a entrevista fosse reduzida a uma lista de acontecimentos?</aside></div><footer><span>Silva (2025), p. 43–49, 81–92</span><span>11 / 15</span></footer></main>"
+      "html": "<main class=\"scene cream\" data-page=\"s11\"><div class=\"copy\"><div class=\"kicker\">4 · Pesquisa (auto)biográfica</div><h1>O que Bertha escolheu contar?</h1><p>EJA, universidade, um convite. Ao aproximar esses episódios, Bertha interpreta quem se tornou. Delory-Momberger ajuda a compreender esse trabalho de dar forma ao vivido.</p></div><figure><img src=\"media/convite.webp\" alt=\"Ilustração de uma conversa entre uma estudante e uma professora.\"></figure><footer><span>Silva (2025), p. 43–49, 81–92</span><span>11 / 15</span></footer></main>"
     },
     {
       "id": "permanencia-12",
       "section": "4 · Relação com o saber",
-      "title": "O que aprender modifica?",
+      "title": "Aprender muda uma relação",
       "presenter": "Grupo",
       "notes": [
+        {
+          "label": "Condução",
+          "text": "Peça um exemplo da própria formação que modificou uma relação fora da universidade. Charlot é a aproximação proposta pelo seminário. O procedimento empregado na dissertação trabalha com os motivos recorrentes e sua gestão."
+        },
         {
           "label": "Para apresentar",
           "text": "Evite atribuir a Charlot o procedimento metodológico da dissertação. Use o caso para mostrar como a formação altera um modo de perceber outra pessoa."
@@ -206,14 +254,18 @@
           "text": "Silva (2025), p. 48–49, 65–81. Os nomes das participantes são pseudônimos da dissertação."
         }
       ],
-      "html": "<main class=\"reading\"><header><span>4 · Relação com o saber</span><span>PPGE / UFAL</span></header><div class=\"content\"><h1>O que aprender modifica?</h1><div class=\"spread\"><p class=\"lead\">Nísia percebe que sua relação com a filha mudou ao longo da formação.</p><p class=\"body\">Na leitura do grupo, Charlot ajuda a perguntar que sentido aprender assume na relação consigo, com os outros e com o mundo.</p></div><aside>Essa aproximação é do seminário. Na dissertação, a análise das entrevistas utiliza motivos recorrentes e sua gestão biográfica.</aside></div><footer><span>Silva (2025), p. 48–49, 65–81</span><span>12 / 15</span></footer></main>"
+      "html": "<main class=\"scene flip mint\" data-page=\"s12\"><div class=\"copy\"><div class=\"kicker\">4 · Relação com o saber</div><h1>O que mudou entre Nísia e a filha?</h1><p>A partir de Charlot, o grupo lê essa cena como uma aprendizagem que transforma a relação consigo, com outra pessoa e com o mundo.</p></div><figure><img src=\"media/escuta.webp\" alt=\"Ilustração de uma mulher abaixada para escutar uma criança.\"></figure><footer><span>Silva (2025), p. 48–49, 65–81</span><span>12 / 15</span></footer></main>"
     },
     {
       "id": "permanencia-13",
       "section": "5 · Conversa com a turma",
-      "title": "Chegar à aula. Poder ficar.",
+      "title": "Discussão em duplas",
       "presenter": "Roteiro do seminário",
       "notes": [
+        {
+          "label": "Condução",
+          "text": "Dê 30 segundos reais às duplas. Ouça uma proposta concreta e clique na dimensão indicada por quem falou. A turma pode explorar outra opção e observar o que muda. No slide seguinte, volte ao relato de Anália."
+        },
         {
           "label": "Para apresentar",
           "text": "Dê tempo real para conversa. Peça uma resposta sobre as condições materiais e outra sobre a relação com docentes e colegas. O próximo slide recupera episódios narrados."
@@ -223,14 +275,18 @@
           "text": "Silva (2025), p. 92–105. Os nomes das participantes são pseudônimos da dissertação."
         }
       ],
-      "html": "<main class=\"focus\"><header><span>5 · Conversa com a turma</span><span>PPGE / UFAL</span></header><div class=\"content\"><h1>Chegar à aula. Poder ficar.</h1><div class=\"spread\"><p class=\"lead\">Imaginem uma estudante que chega com o filho porque o cuidado combinado para aquele dia falhou.</p><p class=\"body\">Em duplas, pensem em duas respostas. O que permite que ela chegue? O que permite que participe da aula depois de chegar?</p></div><aside>Conversem por 30 segundos. Avance para comparar as respostas.</aside></div><footer><span>Silva (2025), p. 92–105</span><span>13 / 15</span></footer></main>"
+      "html": "<main class=\"workshop yellow\" data-page=\"s13\"><div class=\"kicker\">5 · Discussão em duplas</div><h1>A estudante chegou com o filho. E agora?</h1><p>Em 30 segundos, combinem uma mudança que permitiria a ela assistir à aula. Depois, escolham qual dimensão a proposta alcança.</p><div class=\"choices\"><button type=\"button\" data-pick=\"material\" aria-controls=\"s13-material\" aria-expanded=\"false\">Tempo e estrutura</button><button type=\"button\" data-pick=\"pertencer\" aria-controls=\"s13-pertencer\" aria-expanded=\"false\">Acolhimento</button><button type=\"button\" data-pick=\"ambos\" aria-controls=\"s13-ambos\" aria-expanded=\"false\">As duas dimensões</button></div><div class=\"responses\" aria-live=\"polite\"><div class=\"response\" data-reply=\"material\" id=\"s13-material\" hidden>Por exemplo, atendimento infantil compatível com o turno. Quem garantiria o serviço durante todo o semestre?</div><div class=\"response\" data-reply=\"pertencer\" id=\"s13-pertencer\" hidden>Como docentes e colegas podem reconhecer a estudante como integrante da turma quando ela chega com a criança?</div><div class=\"response\" data-reply=\"ambos\" id=\"s13-ambos\" hidden>Uma vaga viabiliza a chegada. O que faz com que a estudante também possa participar e aprender?</div></div><footer><span>Silva (2025), p. 92–105</span><span>13 / 15</span></footer></main>"
     },
     {
       "id": "permanencia-14",
       "section": "5 · Considerações",
-      "title": "Quem assume o custo de permanecer?",
+      "title": "Chegar, ficar e participar",
       "presenter": "Roteiro do seminário",
       "notes": [
+        {
+          "label": "Condução",
+          "text": "Recupere a proposta de uma dupla e pergunte quem teria condições de sustentá-la. Encerre discutindo o que um curso que forma docentes pode fazer com o que sabe sobre infância e cuidado."
+        },
         {
           "label": "Para apresentar",
           "text": "Retome as respostas e a pergunta inicial. A existência de um auxílio ou de uma vaga não resolve sozinha horários, informação e reconhecimento. Conclua com uma ação institucional sugerida pela turma."
@@ -240,14 +296,18 @@
           "text": "Silva (2025), p. 103–115. Os nomes das participantes são pseudônimos da dissertação."
         }
       ],
-      "html": "<main class=\"reading\"><header><span>5 · Considerações</span><span>PPGE / UFAL</span></header><div class=\"content\"><h1>Quem assume o custo de permanecer?</h1><div class=\"spread\"><p class=\"lead\">Quando os filhos conseguem atendimento integral, muda o tempo disponível. Quando uma docente pede que Anália saia com o filho, muda o lugar que ela pode ocupar na turma.</p><p class=\"body\">Condições materiais e reconhecimento se articulam. Um curso que forma docentes também pode perguntar como acolhe as crianças que chegam com suas mães.</p></div><aside>Que responsabilidade a universidade pode assumir para que o acolhimento tenha continuidade?</aside></div><footer><span>Silva (2025), p. 103–115</span><span>14 / 15</span></footer></main>"
+      "html": "<main class=\"scene blue\" data-page=\"s14\"><div class=\"copy\"><div class=\"kicker\">5 · Considerações do grupo</div><h1>Quem torna possível ficar?</h1><p>Anália conseguiu atendimento integral para os filhos. Em outro momento, uma professora pediu que ela saísse da aula com a criança. Na mesma trajetória, estrutura e acolhimento mudam o que é possível viver na universidade.</p></div><figure><img src=\"media/roda.webp\" alt=\"Ilustração de estudantes conversando em roda no campus.\"></figure><footer><span>Silva (2025), p. 103–115</span><span>14 / 15</span></footer></main>"
     },
     {
       "id": "permanencia-15",
       "section": "Leitura para a turma",
-      "title": "Voltar às três vozes",
+      "title": "Onde ler as histórias",
       "presenter": "Roteiro do seminário",
       "notes": [
+        {
+          "label": "Condução",
+          "text": "Referência: SILVA, Lara Jordana Lima da. Permanência de jovens-mães-estudantes no curso de Pedagogia: narrativas, adversidades e enfrentamentos. Dissertação de mestrado, PPGE/UFAL, 2025. O apêndice C apresenta a transcriação da entrevista de Bertha. As imagens foram criadas para o seminário e interpretam as cenas narradas."
+        },
         {
           "label": "Para apresentar",
           "text": "O apêndice C, nas páginas 129–139, permite acompanhar a transcriação da entrevista de Bertha. A seção 4.2.2 é o recorte indicado para preparar a conversa coletiva."
@@ -257,7 +317,7 @@
           "text": "Silva (2025), p. 65–109. Os nomes das participantes são pseudônimos da dissertação."
         }
       ],
-      "html": "<main class=\"reading\"><header><span>Leitura para a turma</span><span>PPGE / UFAL</span></header><div class=\"content\"><h1>Voltar às três vozes</h1><div class=\"spread\"><p class=\"lead\">Seção 4.2.2 · Algumas reflexões · p. 102–109</p><p class=\"body\">Para acompanhar os percursos individuais: Nísia, p. 65–81; Bertha, p. 81–92; Anália, p. 92–102.</p></div><aside>Silva, Lara Jordana Lima da. Permanência de jovens-mães-estudantes no curso de Pedagogia: narrativas, adversidades e enfrentamentos. PPGE/UFAL, 2025.</aside></div><footer><span>Silva (2025), p. 65–109</span><span>15 / 15</span></footer></main>"
+      "html": "<main class=\"scene flip peach\" data-page=\"s15\"><div class=\"copy\"><div class=\"kicker\">Leitura para a turma</div><h1>Voltem às vozes das estudantes</h1><p>Leiam “Algumas reflexões”, p. 102–109. Para acompanhar uma trajetória inteira: Nísia, p. 65–81; Bertha, p. 81–92; Anália, p. 92–102.</p></div><figure><img src=\"media/caderno.webp\" alt=\"Ilustração de um caderno ao lado de um brinquedo, uma chave e uma passagem.\"></figure><footer><span>Silva (2025), p. 65–109</span><span>15 / 15</span></footer></main>"
     }
   ]
 }
