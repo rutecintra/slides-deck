@@ -83,16 +83,14 @@ button:focus-visible { outline: 5px solid #b14527; outline-offset: 3px; }
 .argument-body p + p { border-left: 3px solid var(--accent); padding-left: 48px; }
 .short-cite { font: 18px/1.35 Seminar, sans-serif; }
 
-[data-page=s1] h1.cover-title { font-size: 66px; line-height: 1.05; letter-spacing: -2px; }
-.projector { padding: 76px 86px 85px; display: flex; flex-direction: column; }
-.projector h1 { margin: 0 0 20px; font-size: 80px; }
-.projector .caption { max-width: 1320px; font-size: 35px; }
-.plate { width: 100%; height: 465px; margin: auto 0; color: var(--ink); overflow: visible; }
-.plate path, .plate rect { fill: none; stroke: currentColor; stroke-width: 5px; stroke-linecap: round; stroke-linejoin: round; }
-.plate .accent { stroke: var(--accent); stroke-width: 8px; }
-.plate .faint { opacity: .38; }
-.plate .dot { fill: var(--accent); }
-.plate text { fill: currentColor; font-family: Seminar, sans-serif; font-size: 32px; }
-.plate .mid { font-weight: 800; font-size: 40px; }
-.plate .display { font-weight: 800; font-size: 58px; }
-.plate .huge { font-weight: 800; font-size: 140px; }
+.illustrated { padding: 70px 80px 90px; }
+.illustrated h1 { max-width: 1430px; font-size: 76px; line-height: 1.07; margin: 18px 0 42px; }
+.illustrated-body { display: grid; grid-template-columns: 1.17fr 1fr; gap: 54px; align-items: center; }
+.illustrated-body p { font-size: 35px; line-height: 1.35; }
+.illustrated-body p + p { margin-top: 25px; }
+.line-art { display: block; width: 100%; height: 465px; fill: none; stroke: var(--ink); stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; }
+.line-art .shade { fill: var(--accent); fill-opacity: .23; }
+.line-art .paper { fill: var(--paper); }
+.line-art .accentfill { fill: var(--accent); }
+.line-art .wash { fill: var(--paper); stroke: var(--accent); stroke-width: 8; }
+.line-art .heavy { stroke: var(--accent); stroke-width: 16; }
