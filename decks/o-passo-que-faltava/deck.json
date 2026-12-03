@@ -1,0 +1,111 @@
+{
+  "id": "o-passo-que-faltava",
+  "title": "O passo que faltava",
+  "language": "pt-BR",
+  "slides": [
+    {
+      "id": "fase-1",
+      "section": "Fim do TCC",
+      "title": "Eu olhava para as respostas das professoras e pensava: “Tem como fazer”.",
+      "presenter": "Rute Cintra",
+      "notes": [
+        {
+          "label": "Para lembrar",
+          "text": "O que as atividades iniciais e finais mostravam sobre abstração e algoritmos."
+        }
+      ],
+      "html": "<main><figure style=\"background-image:url('fotos/foto1.jpg')\" aria-label=\"Foto da fase 1\"></figure><footer><p>Fim do TCC</p><h1>Eu olhava para as respostas das professoras e pensava: “Tem como fazer”.</h1></footer></main>"
+    },
+    {
+      "id": "fase-2",
+      "section": "Chapecó · 2015–2018",
+      "title": "Foi depois de sair da Ciência da Computação que me tornei programadora.",
+      "presenter": "Rute Cintra",
+      "notes": [
+        {
+          "label": "Para lembrar",
+          "text": "Minha experiência na UFFS e o espaço que eu procurava na programação."
+        }
+      ],
+      "html": "<main><figure style=\"background-image:url('fotos/foto2.jpg')\" aria-label=\"Foto da fase 2\"></figure><footer><p>Chapecó · 2015–2018</p><h1>Foi depois de sair da Ciência da Computação que me tornei programadora.</h1></footer></main>"
+    },
+    {
+      "id": "fase-3",
+      "section": "Matemática · 2018",
+      "title": "Nas disciplinas em que sobravam vagas, descobri a Pedagogia.",
+      "presenter": "Rute Cintra",
+      "notes": [
+        {
+          "label": "Para lembrar",
+          "text": "As disciplinas pedagógicas, o primeiro contato com Paulo Freire e minha escolha pela docência."
+        }
+      ],
+      "html": "<main><figure style=\"background-image:url('fotos/foto3.jpg')\" aria-label=\"Foto da fase 3\"></figure><footer><p>Matemática · 2018</p><h1>Nas disciplinas em que sobravam vagas, descobri a Pedagogia.</h1></footer></main>"
+    },
+    {
+      "id": "fase-4",
+      "section": "Iniciação científica · 2023–2024",
+      "title": "Hoje eu faria outras perguntas àquelas professoras.",
+      "presenter": "Rute Cintra",
+      "notes": [
+        {
+          "label": "Para lembrar",
+          "text": "As entrevistas sobre tecnologias na educação especial e as histórias que ficaram fora do roteiro."
+        }
+      ],
+      "html": "<main><figure style=\"background-image:url('fotos/foto4.jpg')\" aria-label=\"Foto da fase 4\"></figure><footer><p>Iniciação científica · 2023–2024</p><h1>Hoje eu faria outras perguntas àquelas professoras.</h1></footer></main>"
+    },
+    {
+      "id": "fase-5",
+      "section": "Formação de professoras",
+      "title": "Reencontrei a Computação numa formação que podia acontecer até sem internet.",
+      "presenter": "Rute Cintra",
+      "notes": [
+        {
+          "label": "Para lembrar",
+          "text": "A computação desplugada e a experiência com professoras da educação infantil."
+        }
+      ],
+      "html": "<main><figure style=\"background-image:url('fotos/foto5.jpg')\" aria-label=\"Foto da fase 5\"></figure><footer><p>Formação de professoras</p><h1>Reencontrei a Computação numa formação que podia acontecer até sem internet.</h1></footer></main>"
+    },
+    {
+      "id": "fase-6",
+      "section": "Primeiro semestre do mestrado",
+      "title": "Como eu chegaria à escola com uma formação se ainda sabia tão pouco sobre ela?",
+      "presenter": "Rute Cintra",
+      "notes": [
+        {
+          "label": "Para lembrar",
+          "text": "O projeto de formação permanente e as perguntas que surgiram nas aulas."
+        }
+      ],
+      "html": "<main><figure style=\"background-image:url('fotos/foto6.jpg')\" aria-label=\"Foto da fase 6\"></figure><footer><p>Primeiro semestre do mestrado</p><h1>Como eu chegaria à escola com uma formação se ainda sabia tão pouco sobre ela?</h1></footer></main>"
+    },
+    {
+      "id": "fase-7",
+      "section": "A conversa que mudou o projeto",
+      "title": "“Vá na SEMED antes.”",
+      "presenter": "Rute Cintra",
+      "notes": [
+        {
+          "label": "Para lembrar",
+          "text": "A conversa que me levou a reescrever o projeto. O que a rede já propunha às professoras?"
+        }
+      ],
+      "html": "<main><figure style=\"background-image:url('fotos/foto7.jpg')\" aria-label=\"Foto da fase 7\"></figure><footer><p>A conversa que mudou o projeto</p><h1>“Vá na SEMED antes.”</h1></footer></main>"
+    },
+    {
+      "id": "fase-8",
+      "section": "Maceió · pesquisa atual",
+      "title": "Como a rede municipal de Maceió está implementando a BNCC Computação?",
+      "presenter": "Rute Cintra",
+      "notes": [
+        {
+          "label": "Para lembrar",
+          "text": "Quero conhecer as decisões da rede e suas condições de formação. No doutorado, quero construir a formação com as professoras."
+        }
+      ],
+      "html": "<main><figure style=\"background-image:url('fotos/foto8.jpg')\" aria-label=\"Foto da fase 8\"></figure><footer><p>Maceió · pesquisa atual</p><h1>Como a rede municipal de Maceió está implementando a BNCC Computação?</h1></footer></main>"
+    }
+  ]
+}

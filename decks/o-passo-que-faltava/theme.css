@@ -1,0 +1,7 @@
+* { box-sizing: border-box; }
+body { margin: 0; color: #322c26; background: #f8f4ec; }
+main { height: 900px; padding: 40px 64px; display: grid; grid-template-rows: 630px 1fr; }
+figure { margin: 0; background: #eee8dc center / contain no-repeat; }
+footer { align-self: center; }
+p { margin: 0 0 12px; font: 28px Arial,sans-serif; color: #76563e; }
+h1 { margin: 0; font: 50px/1.12 Georgia,serif; }
