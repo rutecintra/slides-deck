@@ -7,7 +7,7 @@ Rute Cintra's presentation library, with stable links and a shared audience/spea
 1. **SIP AI workshop** — `decks/sip-ai-workshop/`: 29 approved audience slides, with the latest slide 20 examples and technical glossary in the speaker notes.
 2. **Early childhood** — `decks/early-childhood/`: 27 slides, including two video discussion pauses, redesigned as a high-contrast typographic presentation, with chapter references and each group member's notes.
 
-3. **Permanecer na Pedagogia** — `decks/permanencia/`: 15 seminar slides with three narrative portraits, audience discussion, and presenter notes.
+3. **Permanecer na Pedagogia** — `decks/permanencia/`: 16 seminar slides with three narrative portraits, audience discussion, and presenter notes.
 
 Open a presentation normally for audience view. Append `?mode=speaker` for the speaker workspace, then choose **Open audience window** and move it to the projector. Slides synchronize across same-origin windows in the same browser using BroadcastChannel. This is not remote-device synchronization. Each presentation is authored once in `deck.json`.
 

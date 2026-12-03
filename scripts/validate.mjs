@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { readFile, access } from 'node:fs/promises';
 import { execFileSync } from 'node:child_process';
-const expected = {'sip-ai-workshop':29,'early-childhood':27,'permanencia':15};
+const expected = {'sip-ai-workshop':29,'early-childhood':27,'permanencia':16};
 for (const [name,count] of Object.entries(expected)) {
  const directory = `decks/${name}`;
  const deck = JSON.parse(await readFile(`${directory}/deck.json`,'utf8'));

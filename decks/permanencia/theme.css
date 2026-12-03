@@ -65,3 +65,11 @@ button:focus-visible { outline: 5px solid #b14527; outline-offset: 3px; }
   .response { margin-top: 12px; font-size: 23px; }
   .workshop .response { font-size: 28px; }
 }
+
+.bib { padding: 54px 72px 88px; }
+.bib h1 { font-size: 76px; margin: 0 0 42px; }
+.bib-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 42px 70px; }
+.bib-grid section { border-top: 2px solid var(--ink); padding-top: 15px; }
+.bib h2 { font-size: 28px; margin: 0 0 12px; }
+.bib a { color: var(--accent); }
+.bib p { font-size: 27px; line-height: 1.37; }
