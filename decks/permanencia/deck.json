@@ -1,0 +1,29 @@
+{
+  "id": "permanencia",
+  "title": "Permanecer na Pedagogia",
+  "subtitle": "Narrativas de jovens-mães-estudantes",
+  "language": "pt-BR",
+  "slides": [
+    {
+      "id": "permanencia-01",
+      "title": "Permanecer na Pedagogia",
+      "section": "Seminário PPGE/UFAL",
+      "presenter": "Grupo",
+      "html": "<main><header><span>PPGE / UFAL</span><span>Seminário de pesquisa (auto)biográfica</span></header><div class=\"heading\"><h1>Permanecer na Pedagogia</h1><p>Lara Jordana Lima da Silva · Dissertação de mestrado · 2025</p></div><nav aria-label=\"Tópicos da apresentação\"><button type=\"button\" data-topic=\"0\" aria-pressed=\"true\">A pesquisa</button><button type=\"button\" data-topic=\"1\" aria-pressed=\"false\">O método</button><button type=\"button\" data-topic=\"2\" aria-pressed=\"false\">A coerência</button><button type=\"button\" data-topic=\"3\" aria-pressed=\"false\">O diálogo teórico</button><button type=\"button\" data-topic=\"4\" aria-pressed=\"false\">O debate</button></nav><section data-panel=\"0\" ><div><small>A pesquisa</small><h2>O que a lista de presença deixa de fora?</h2></div><article><p>Estar matriculada, chegar à aula e ter tempo para aprender são experiências diferentes.</p><p>A dissertação investiga como jovens-mães-estudantes permanecem na Pedagogia da UFAL e que táticas constroem diante das situações-limite.</p><footer>Silva (2025), p. 10–16.</footer></article></section><section data-panel=\"1\" hidden><div><small>O método</small><h2>Como se investiga a permanência?</h2></div><article><p>20 produções localizadas. 5 trabalhos aprofundados. 3 entrevistas biográficas.</p><p>A autora levantou estudos de 2020 a 2023, interpretou cada narrativa e depois comparou os temas recorrentes. Também sistematizou propostas para a universidade.</p><footer>Silva (2025), p. 14–15, 41–52.</footer></article></section><section data-panel=\"2\" hidden><div><small>A coerência</small><h2>Que pergunta os dados conseguem responder?</h2></div><article><p>As entrevistas permitem compreender os sentidos atribuídos ao estudo e as táticas de permanência.</p><p>O recorte alcança estudantes matriculadas. Para estimar evasão ou avaliar a cobertura de uma política, seria preciso outro desenho de pesquisa.</p><footer>Silva (2025), p. 46–49, 110–115.</footer></article></section><section data-panel=\"3\" hidden><div><small>O diálogo teórico</small><h2>O que fazemos quando contamos como aprendemos?</h2></div><article><p>Na pesquisa biográfica, narrar envolve escolher episódios e estabelecer relações entre eles.</p><p>Delory-Momberger ajuda a pensar a construção de sentido pelo relato. A partir de Charlot, o grupo pergunta como aprender transforma a relação consigo, com os outros e com o mundo.</p><footer>Silva (2025), p. 43–49.</footer></article></section><section data-panel=\"4\" hidden><div><small>O debate</small><h2>O que torna possível ficar e aprender?</h2></div><article><p>Tempo, cuidado e redes de apoio sustentam a permanência material. Reconhecimento e participação dão forma ao pertencimento.</p><p>Quais condições de estudo uma universidade pode garantir coletivamente, inclusive quando as redes pessoais de apoio são frágeis?</p><footer>Silva (2025), p. 102–115.</footer></article></section></main>",
+      "notes": [
+        {
+          "label": "Descrição",
+          "text": "Comece pedindo à turma dois exemplos de condições necessárias para estudar. Retome as respostas ao discutir permanência material e simbólica."
+        },
+        {
+          "label": "Método e resultados",
+          "text": "Destaque o levantamento, a análise biográfica e a sistematização de propostas. Nos resultados, aparecem as responsabilidades concorrentes, as redes de cuidado, a maternidade como desafio e força, a reelaboração de expectativas e os projetos de futuro. A devolução aconteceu por escrito."
+        },
+        {
+          "label": "Diálogo e discussão",
+          "text": "Diferencie os conceitos empregados na dissertação da aproximação com Charlot proposta no seminário. Para encerrar, peça uma ação institucional e discuta qual aspecto da permanência ela alcançaria."
+        }
+      ]
+    }
+  ]
+}
