@@ -27,7 +27,7 @@
           "text": "Silva (2025), p. 10–16."
         }
       ],
-      "html": "<main class=\"scene blue\" data-page=\"s1\"><div class=\"copy\"><h1>Permanecer<br>na Pedagogia</h1><p>Permanência de jovens-mães-estudantes no curso de Pedagogia: narrativas, adversidades e enfrentamentos.<br><small>Lara Jordana Lima da Silva · Mestrado em Educação · 2025</small></p></div><figure><svg role=\"img\" aria-label=\"Três percursos formam as páginas de um caderno.\" viewBox=\"0 0 600 540\"><path d=\"M54 370 Q170 298 300 360 Q430 280 550 310 M54 340 Q174 269 300 330 Q430 248 550 280 M54 310 Q174 232 300 300 Q430 214 550 250\"/><path class=\"accent\" d=\"M300 300v60\"/></svg></figure><footer><span>Silva (2025), p. 10–16</span><span>01 / 16</span></footer></main>"
+      "html": "<main class=\"scene blue\" data-page=\"s1\"><div class=\"copy\"><h1>Permanecer<br>na Pedagogia</h1><p>Permanência de jovens-mães-estudantes no curso de Pedagogia: narrativas, adversidades e enfrentamentos.<br><small>Lara Jordana Lima da Silva · Mestrado em Educação · 2025</small></p></div><figure><svg role=\"img\" aria-label=\"Três percursos formam as páginas de um caderno.\" viewBox=\"0 0 600 540\"><path d=\"M54 370 Q170 298 300 360 Q430 280 550 310 M54 340 Q174 269 300 330 Q430 248 550 280 M54 310 Q174 232 300 300 Q430 214 550 250\"/><path class=\"accent\" d=\"M300 300v60\"/></svg></figure><footer><span class=\"short-cite\">(Silva, 2025)</span><span>1 / 20</span></footer></main>"
     },
     {
       "id": "permanencia-2",
@@ -40,15 +40,15 @@
           "text": "Quando fazemos a chamada, registramos a presença em um instante muito preciso. Para Anália, esse instante começava bem antes. Ela descreve um trajeto de ônibus com duas crianças e três bolsas para conseguir assistir à aula. A pergunta que me interessa é quanto desse trabalho cabe no registro de uma presença."
         },
         {
-          "label": "Respostas possíveis",
-          "text": "Podem surgir transporte, horário do ônibus, alguém para cuidar ou o tempo de preparar as crianças. Se aparecer “ela se esforçou”, reconheça o esforço e peça que a turma identifique uma condição concreta que o tornou possível. A modal traz o episódio narrado; as hipóteses da turma não devem ser atribuídas à participante."
+          "label": "Para conversar com a turma",
+          "text": "A diferença entre chegar e conseguir estudar abre o tema. Se alguém atribuir a permanência à força de vontade, vale voltar a um detalhe do episódio: onde estariam as crianças se Anália não pudesse levá-las? O foco passa do esforço individual às condições concretas."
         },
         {
           "label": "Referência",
           "text": "Silva (2025), p. 92–105."
         }
       ],
-      "html": "<main class=\"scene cream\" data-page=\"s2\"><div class=\"copy\"><h1>Antes da chamada</h1><p>O que a lista de presença deixa de fora?</p><button class=\"open-case\" type=\"button\" data-open-case aria-haspopup=\"dialog\" aria-controls=\"case-2\">Relato de Anália</button><dialog id=\"case-2\" aria-labelledby=\"title-2\"><button data-close-case type=\"button\" autofocus>Fechar ×</button><h2 id=\"title-2\">O que uma presença registra</h2><div class=\"case-grid\"><section><h3>O registro</h3><p>Uma estudante esteve na aula.</p></section><section><h3>O percurso narrado</h3><p>Anália conta que chegou a pegar o ônibus com duas crianças e três bolsas para conseguir assistir à aula. O deslocamento e a organização do cuidado antecederam a chamada.</p></section></div><small>Silva (2025), p. 92–105.</small></dialog></div><figure><svg role=\"img\" aria-label=\"Uma chamada registra apenas a presença.\" viewBox=\"0 0 600 540\"><text x=\"64\" y=\"150\">Chamada</text><path d=\"M64 183h470 M64 258h470 M64 333h470 M64 408h470\"/><path class=\"accent\" d=\"m465 221 16 15 32-41\"/></svg></figure><footer><span>Silva (2025), p. 92–105</span><span>02 / 16</span></footer></main>"
+      "html": "<main class=\"scene cream\" data-page=\"s2\"><div class=\"copy\"><h1>Antes da chamada</h1><p>Anália pegou o ônibus com duas crianças e três bolsas para assistir à aula. Na chamada, esse percurso cabe em uma palavra: presente.</p></div><figure><svg role=\"img\" aria-label=\"Uma chamada registra apenas a presença.\" viewBox=\"0 0 600 540\"><text x=\"64\" y=\"150\">Chamada</text><path d=\"M64 183h470 M64 258h470 M64 333h470 M64 408h470\"/><path class=\"accent\" d=\"m465 221 16 15 32-41\"/></svg></figure><footer><span class=\"short-cite\">(Silva, 2025)</span><span>2 / 20</span></footer></main>"
     },
     {
       "id": "permanencia-3",
@@ -61,8 +61,8 @@
           "text": "O objetivo geral foi compreender, pelas narrativas orais, como essas jovens permanecem na Pedagogia da UFAL. A pergunta tem duas partes porque conhecer a dificuldade ainda deixa aberta a questão de como elas agem diante dela."
         },
         {
-          "label": "Resposta que a pesquisa constrói",
-          "text": "A sobrecarga e os horários de cuidado dificultam estudar. Entre as táticas estão reorganizar disciplinas, reservar a noite para ler e recorrer às redes de apoio. Cada jovem mobiliza recursos diferentes. Os três relatos a seguir dão conteúdo a essa resposta."
+          "label": "Exemplo e interpretação",
+          "text": "Silva emprega situação-limite para discutir obstáculos que se constituem socialmente e tática para compreender o que as estudantes conseguem fazer dentro das condições disponíveis. Anália desloca a leitura para a noite. Essa reorganização ajuda a explicar a continuidade do estudo e o custo que ela assume."
         },
         {
           "label": "Exemplo e interpretação",
@@ -73,7 +73,7 @@
           "text": "Silva (2025), p. 14–15."
         }
       ],
-      "html": "<main class=\"scene flip peach\" data-page=\"s3\"><div class=\"copy\"><h1>A questão que orientou a pesquisa</h1><p>Quais situações-limite as jovens-mães-estudantes enfrentam na Pedagogia da UFAL e que táticas mobilizam para permanecer no curso?</p></div><figure><svg role=\"img\" aria-label=\"O percurso entre ingressar e permanecer contém desvios.\" viewBox=\"0 0 600 540\"><circle cx=\"76\" cy=\"306\" r=\"11\"/><path d=\"M88 306h80c74 0 14-146 98-146s18 182 113 182h136\"/><path class=\"accent\" d=\"m494 322 22 20-22 21\"/><text x=\"45\" y=\"385\">Ingresso</text><text x=\"380\" y=\"409\">Permanência</text></svg></figure><footer><span>Silva (2025), p. 14–15</span><span>03 / 16</span></footer></main>"
+      "html": "<main class=\"scene flip peach\" data-page=\"s3\"><div class=\"copy\"><h1>A questão que orientou a pesquisa</h1><p>Quais situações-limite as jovens-mães-estudantes enfrentam na Pedagogia da UFAL e que táticas mobilizam para permanecer no curso?</p></div><figure><svg role=\"img\" aria-label=\"O percurso entre ingressar e permanecer contém desvios.\" viewBox=\"0 0 600 540\"><circle cx=\"76\" cy=\"306\" r=\"11\"/><path d=\"M88 306h80c74 0 14-146 98-146s18 182 113 182h136\"/><path class=\"accent\" d=\"m494 322 22 20-22 21\"/><text x=\"45\" y=\"385\">Ingresso</text><text x=\"380\" y=\"409\">Permanência</text></svg></figure><footer><span class=\"short-cite\">(Silva, 2025)</span><span>3 / 20</span></footer></main>"
     },
     {
       "id": "permanencia-4",
@@ -98,7 +98,7 @@
           "text": "Silva (2025), p. 14–15, 41–52."
         }
       ],
-      "html": "<main class=\"methods cream\" data-page=\"s4\"><h1>Da busca à escuta</h1><div class=\"numbers\"><section><strong>20</strong><h2>produções localizadas</h2><p>Levantamento de 2020 a 2023 sobre maternidade e universidade.</p></section><section><strong>5</strong><h2>trabalhos aprofundados</h2><p>Recorte de Pedagogia em universidades federais.</p></section><section><strong>3</strong><h2>estudantes entrevistadas</h2><p>Voluntárias do 5º ao 9º período. Entrevistas pelo Google Meet.</p></section></div><p>A autora mapeou estudos, interpretou trajetórias e reuniu propostas das estudantes.</p><footer><span>Silva (2025), p. 14–15, 41–52</span><span>04 / 16</span></footer></main>"
+      "html": "<main class=\"methods cream\" data-page=\"s4\"><h1>Da busca à escuta</h1><div class=\"numbers\"><section><strong>20</strong><h2>produções localizadas</h2><p>Levantamento de 2020 a 2023 sobre maternidade e universidade.</p></section><section><strong>5</strong><h2>trabalhos aprofundados</h2><p>Recorte de Pedagogia em universidades federais.</p></section><section><strong>3</strong><h2>estudantes entrevistadas</h2><p>Voluntárias do 5º ao 9º período. Entrevistas pelo Google Meet.</p></section></div><p>A autora mapeou estudos, interpretou trajetórias e reuniu propostas das estudantes.</p><footer><span class=\"short-cite\">(Silva, 2025)</span><span>4 / 20</span></footer></main>"
     },
     {
       "id": "permanencia-5",
@@ -119,7 +119,7 @@
           "text": "Silva (2025), p. 44–49."
         }
       ],
-      "html": "<main class=\"scene flip pink\" data-page=\"s5\"><div class=\"copy\"><h1>Da entrevista à interpretação</h1><p>A autora identifica o que retorna em cada relato e como a jovem age diante dessas situações. Só depois compara as três trajetórias.</p></div><figure><svg role=\"img\" aria-label=\"O motivo reaparece em uma história antes da comparação entre histórias.\" viewBox=\"0 0 600 540\"><path d=\"M64 185h476 M64 255h480 M64 325h455\"/><path class=\"accent\" d=\"M110 200h75 M300 270h75 M216 340h75\"/><text x=\"65\" y=\"417\">Motivos recorrentes</text></svg></figure><footer><span>Silva (2025), p. 44–49</span><span>05 / 16</span></footer></main>"
+      "html": "<main class=\"scene flip pink\" data-page=\"s5\"><div class=\"copy\"><h1>Da entrevista à interpretação</h1><p>A autora identifica o que retorna em cada relato e como a jovem age diante dessas situações. Só depois compara as três trajetórias.</p></div><figure><svg role=\"img\" aria-label=\"O motivo reaparece em uma história antes da comparação entre histórias.\" viewBox=\"0 0 600 540\"><path d=\"M64 185h476 M64 255h480 M64 325h455\"/><path class=\"accent\" d=\"M110 200h75 M300 270h75 M216 340h75\"/><text x=\"65\" y=\"417\">Motivos recorrentes</text></svg></figure><footer><span class=\"short-cite\">(Silva, 2025; Delory-Momberger, 2012)</span><span>5 / 20</span></footer></main>"
     },
     {
       "id": "permanencia-6",
@@ -140,7 +140,7 @@
           "text": "Silva (2025), p. 65–81, 103."
         }
       ],
-      "html": "<main class=\"scene mint\" data-page=\"s6\"><div class=\"copy\"><h1>Nísia</h1><p>Na Pedagogia, Nísia passou a prestar mais atenção às vontades da filha. Ela reconhece na relação entre as duas algo que aprendeu na universidade.</p></div><figure><blockquote>“A universidade me fez ver o mundo de outra forma.”<cite>Nísia · p. 65</cite></blockquote></figure><footer><span>Silva (2025), p. 65–81, 103</span><span>06 / 16</span></footer></main>"
+      "html": "<main class=\"scene mint\" data-page=\"s6\"><div class=\"copy\"><h1>Nísia</h1><p>Na Pedagogia, Nísia passou a prestar mais atenção às vontades da filha. Ela reconhece na relação entre as duas algo que aprendeu na universidade.</p></div><figure><blockquote>Aprender a escutar a filha</blockquote></figure><footer><span class=\"short-cite\">(Silva, 2025)</span><span>6 / 20</span></footer></main>"
     },
     {
       "id": "permanencia-7",
@@ -161,7 +161,7 @@
           "text": "Silva (2025), p. 81–92, 104–106, 114."
         }
       ],
-      "html": "<main class=\"scene flip peach\" data-page=\"s7\"><div class=\"copy\"><h1>Bertha</h1><p>Depois de retomar os estudos pela EJA, Bertha chegou à federal. Ela se lembra da professora que a convidou a participar quando ainda se sentia pouco vista no curso.</p></div><figure><svg role=\"img\" aria-label=\"Uma cadeira à mesa representa o convite recebido por Bertha.\" viewBox=\"0 0 600 540\"><path d=\"M80 250h430 M115 251v115 M480 251v115\"/><path class=\"accent\" d=\"M261 281h92v59h-92z M268 341v66 M346 341v66\"/><text x=\"78\" y=\"176\">Um convite</text></svg></figure><footer><span>Silva (2025), p. 81–92, 104–106, 114</span><span>07 / 16</span></footer></main>"
+      "html": "<main class=\"scene flip peach\" data-page=\"s7\"><div class=\"copy\"><h1>Bertha</h1><p>Depois de retomar os estudos pela EJA, Bertha chegou à federal. Ela se lembra da professora que a convidou a participar quando ainda se sentia pouco vista no curso.</p></div><figure><svg role=\"img\" aria-label=\"Uma cadeira à mesa representa o convite recebido por Bertha.\" viewBox=\"0 0 600 540\"><path d=\"M80 250h430 M115 251v115 M480 251v115\"/><path class=\"accent\" d=\"M261 281h92v59h-92z M268 341v66 M346 341v66\"/><text x=\"78\" y=\"176\">Um convite</text></svg></figure><footer><span class=\"short-cite\">(Silva, 2025)</span><span>7 / 20</span></footer></main>"
     },
     {
       "id": "permanencia-8",
@@ -182,7 +182,7 @@
           "text": "Silva (2025), p. 92–105."
         }
       ],
-      "html": "<main class=\"scene blue\" data-page=\"s8\"><div class=\"copy\"><h1>Anália</h1><p>De dia, o cuidado interrompia a leitura. Depois que os filhos dormiam, Anália conseguia acompanhar um texto por mais tempo. O atendimento infantil em período integral também mudou sua rotina.</p></div><figure><svg role=\"img\" aria-label=\"A linha fragmentada representa a leitura durante o dia. A linha contínua representa a leitura à noite.\" viewBox=\"0 0 600 540\"><text x=\"50\" y=\"170\">Durante o dia</text><path d=\"M52 211h67m32 0h37m42 0h76m36 0h29m31 0h82\"/><text x=\"50\" y=\"330\">Depois que dormem</text><path class=\"accent\" d=\"M52 371h435\"/></svg></figure><footer><span>Silva (2025), p. 92–105</span><span>08 / 16</span></footer></main>"
+      "html": "<main class=\"scene blue\" data-page=\"s8\"><div class=\"copy\"><h1>Anália</h1><p>De dia, o cuidado interrompia a leitura. Depois que os filhos dormiam, Anália conseguia acompanhar um texto por mais tempo. O atendimento infantil em período integral também mudou sua rotina.</p></div><figure><svg role=\"img\" aria-label=\"A linha fragmentada representa a leitura durante o dia. A linha contínua representa a leitura à noite.\" viewBox=\"0 0 600 540\"><text x=\"50\" y=\"170\">Durante o dia</text><path d=\"M52 211h67m32 0h37m42 0h76m36 0h29m31 0h82\"/><text x=\"50\" y=\"330\">Depois que dormem</text><path class=\"accent\" d=\"M52 371h435\"/></svg></figure><footer><span class=\"short-cite\">(Silva, 2025)</span><span>8 / 20</span></footer></main>"
     },
     {
       "id": "permanencia-9",
@@ -207,123 +207,169 @@
           "text": "Silva (2025), p. 102–109."
         }
       ],
-      "html": "<main class=\"scene cream\" data-page=\"s9\"><div class=\"copy\"><h1>Cinco resultados, três trajetórias</h1><p>A maternidade mobiliza projetos e intensifica conflitos de tempo. As redes de apoio sustentam o cotidiano. As jovens reelaboram expectativas sobre si e constroem projetos de futuro.</p></div><figure><svg role=\"img\" aria-label=\"Três histórias se aproximam sem se confundir.\" viewBox=\"0 0 600 540\"><path d=\"M46 160C173 160 202 340 355 269S476 155 550 163 M46 296C204 296 206 196 353 236S467 315 550 317\"/><path class=\"accent\" d=\"M46 405C139 405 218 250 330 251S460 379 550 397\"/></svg></figure><footer><span>Silva (2025), p. 102–109</span><span>09 / 16</span></footer></main>"
+      "html": "<main class=\"scene cream\" data-page=\"s9\"><div class=\"copy\"><h1>Cinco resultados, três trajetórias</h1><p>A maternidade mobiliza projetos e intensifica conflitos de tempo. As redes de apoio sustentam o cotidiano. As jovens reelaboram expectativas sobre si e constroem projetos de futuro.</p></div><figure><svg role=\"img\" aria-label=\"Três histórias se aproximam sem se confundir.\" viewBox=\"0 0 600 540\"><path d=\"M46 160C173 160 202 340 355 269S476 155 550 163 M46 296C204 296 206 196 353 236S467 315 550 317\"/><path class=\"accent\" d=\"M46 405C139 405 218 250 330 251S460 379 550 397\"/></svg></figure><footer><span class=\"short-cite\">(Silva, 2025)</span><span>9 / 20</span></footer></main>"
     },
     {
       "id": "permanencia-10",
+      "title": "O que a escolha do método explica",
       "section": "Coerência e discrepâncias entre objetivos, questão, método e resultados",
-      "title": "A coerência e o limite da escuta",
       "presenter": "Alícia · Tópico 3 · Coerência e discrepâncias entre objetivos, questão, método e resultados",
+      "html": "<main class=\"argument pink\"><h1>O que a escolha do método explica</h1><div class=\"argument-body\"><p>As três participantes continuavam matriculadas. Suas narrativas permitem compreender como permaneceram e o que essa permanência lhes custou.</p><p>Ler cada trajetória antes de aproximá-las preserva uma diferença: o apoio que libera tempo para Anália pode assumir, para Bertha, a forma de um convite para participar.</p></div><footer><span class=\"short-cite\">(Silva, 2025; Delory-Momberger, 2012)</span><span>10 / 20</span></footer></main>",
       "notes": [
         {
           "label": "Fala-chave",
-          "text": "A coerência está no verbo compreender. As entrevistas permitem conhecer que sentido cada estudante atribui a suas escolhas e como mobiliza recursos para continuar. O material alcança as três trajetórias situadas. Uma estimativa de evasão exigiria conhecer o conjunto das estudantes e ouvir também quem saiu."
+          "text": "A força do desenho está na correspondência entre o verbo compreender e o material produzido. Se eu partisse de uma lista de obstáculos, poderia contar quantas vezes cada jovem menciona o cuidado. A leitura dos motivos recorrentes e de sua gestão permite acompanhar o que ela fez diante deles e que sentido isso assumiu em sua história."
         },
         {
           "label": "Exemplo e interpretação",
-          "text": "As entrevistadas ainda estavam matriculadas quando receberam o convite. Quem saiu definitivamente antes dele fica fora do alcance do estudo. A autora registra ainda a redução das seis participantes previstas para três e a impossibilidade da segunda conversa de restituição. O envio escrito preserva a oportunidade de revisão, embora mude as condições do diálogo."
+          "text": "Há um limite de seleção importante. Alguém que precisou sair definitivamente antes do convite não aparece aqui. O estudo oferece uma explicação situada da permanência dessas mulheres. Estimar a evasão ou explicar por que outras saíram exigiria ampliar o universo e os procedimentos."
         },
         {
-          "label": "Outra tensão e passagem para André",
-          "text": "Bertha propõe explicitamente um grupo de mães. Já a ampliação do atendimento infantil aparece na síntese de possibilidades elaborada pela autora. Distinguir essas autorias ajuda a avaliar o terceiro objetivo. O André retoma agora o que os referenciais do seminário ajudam a enxergar nessas narrativas."
-        },
-        {
-          "label": "Referência",
-          "text": "Silva (2025), p. 46–49, 110–115."
+          "label": "Leituras mobilizadas",
+          "text": "SILVA, Lara Jordana Lima da. Permanência de jovens-mães-estudantes no curso de Pedagogia: narrativas, adversidades e enfrentamentos. 2025. 139 f. Dissertação (Mestrado em Educação) — Universidade Federal de Alagoas, Maceió, 2025.\n\nDELORY-MOMBERGER, Christine. Abordagens metodológicas na pesquisa biográfica. Revista Brasileira de Educação, v. 17, n. 51, p. 523–536, 2012."
         }
-      ],
-      "html": "<main class=\"workshop pink\" data-page=\"s10\"><h1>A coerência e o limite da escuta</h1><p>O objetivo de compreender sentidos encontra resposta nas entrevistas biográficas. O recorte entre estudantes matriculadas delimita as conclusões sobre permanência.</p><button class=\"open-case\" type=\"button\" data-open-case aria-haspopup=\"dialog\" aria-controls=\"case-10\">Desenho da pesquisa</button><dialog id=\"case-10\" aria-labelledby=\"title-10\"><button data-close-case type=\"button\" autofocus>Fechar ×</button><h2 id=\"title-10\">O que o material permite afirmar</h2><div class=\"case-grid\"><section><h3>Coerência</h3><p>A reorganização do tempo de leitura por Anália mostra uma tática de permanência e o sentido que ela ganha naquela trajetória.</p></section><section><h3>Discrepância concreta</h3><p>A metodologia previa uma segunda conversa para discutir a interpretação. Houve envio por escrito da análise, sem o encontro dialogado. Isso reduz a possibilidade de reelaborar as interpretações em conjunto.</p></section></div><small>Silva (2025), p. 47–49, 92–104, 114.</small></dialog><footer><span>Silva (2025), p. 46–49, 110–115</span><span>10 / 16</span></footer></main>"
+      ]
     },
     {
       "id": "permanencia-11",
-      "section": "Diálogo entre os referenciais do estudo e os do seminário",
-      "title": "O sentido de um convite",
-      "presenter": "André · Tópico 4 · Diálogo entre os referenciais do estudo e os do seminário",
+      "title": "Quem interpreta a experiência?",
+      "section": "Coerência e discrepâncias entre objetivos, questão, método e resultados",
+      "presenter": "Alícia · Tópico 3 · Coerência e discrepâncias entre objetivos, questão, método e resultados",
+      "html": "<main class=\"argument pink\"><h1>Quem interpreta a experiência?</h1><div class=\"argument-body\"><p>As estudantes receberam a análise por escrito. A segunda conversa prevista para a restituição não ocorreu.</p><p>Isso importa porque uma participante pode reconhecer os fatos e, ainda assim, discordar do peso que a pesquisadora atribuiu a um episódio.</p></div><footer><span class=\"short-cite\">(Silva, 2025; Reis, 2025)</span><span>11 / 20</span></footer></main>",
       "notes": [
         {
           "label": "Fala-chave",
-          "text": "Em Delory-Momberger, narrar é um trabalho de configuração. A pessoa seleciona episódios e estabelece relações entre eles a partir do presente. Ao ligar retorno à escola, ingresso na universidade e reconhecimento por uma professora, Bertha constrói uma interpretação do próprio percurso."
+          "text": "No capítulo 6 do livro de Reis, a restituição reflexiva dialogada integra o próprio trabalho de interpretação. A participante pode acrescentar uma lembrança, contestar uma associação ou descobrir outra forma de compreender o que narrou. Na dissertação, o envio escrito abriu uma possibilidade de revisão. O registro disponível não autoriza afirmar que houve uma reelaboração conjunta em uma segunda entrevista."
         },
         {
           "label": "Exemplo e interpretação",
-          "text": "Se eu anotasse apenas EJA e ingresso na UFAL, teria uma sequência de acontecimentos. A importância que Bertha atribui ao convite acrescenta uma dimensão que a cronologia sozinha não oferece. Em Rosemeire Reis, a entrevista abre justamente esse espaço para elaborar sentidos em diálogo."
+          "text": "Também há uma diferença de autoria nas propostas. Bertha formula o desejo de reunir mães do curso. A ampliação do atendimento infantil aparece entre as alternativas sintetizadas pela pesquisadora. Essa distinção permite avaliar com precisão o objetivo de sistematizar propostas das participantes."
         },
         {
-          "label": "Referência",
-          "text": "Silva (2025), p. 43–49, 81–92."
+          "label": "Passagem para André",
+          "text": "Essa diferença entre contar uma experiência e interpretar o que ela significa nos leva aos referenciais que André coloca em diálogo."
+        },
+        {
+          "label": "Leituras mobilizadas",
+          "text": "SILVA, Lara Jordana Lima da. Permanência de jovens-mães-estudantes no curso de Pedagogia: narrativas, adversidades e enfrentamentos. 2025. 139 f. Dissertação (Mestrado em Educação) — Universidade Federal de Alagoas, Maceió, 2025.\n\nREIS, Rosemeire. Juventudes, relação com o saber e pesquisa (auto)biográfica: sentidos de aprender & processos de biografização. São Carlos: Pedro & João Editores, 2025."
         }
-      ],
-      "html": "<main class=\"scene cream\" data-page=\"s11\"><div class=\"copy\"><h1>O sentido de um convite</h1><p>EJA, universidade, um convite. Ao aproximar esses episódios, Bertha interpreta quem se tornou. Delory-Momberger ajuda a compreender esse trabalho de dar forma ao vivido.</p></div><figure><svg role=\"img\" aria-label=\"Uma seleção de episódios narrados por Bertha.\" viewBox=\"0 0 600 540\"><path class=\"accent\" d=\"M78 142v244\"/><circle cx=\"78\" cy=\"155\" r=\"7\"/><circle cx=\"78\" cy=\"259\" r=\"7\"/><circle cx=\"78\" cy=\"365\" r=\"7\"/><text x=\"113\" y=\"165\">Retomar pela EJA</text><text x=\"113\" y=\"270\">Chegar à UFAL</text><text x=\"113\" y=\"375\">Ser convidada</text></svg></figure><footer><span>Silva (2025), p. 43–49, 81–92</span><span>11 / 16</span></footer></main>"
+      ]
     },
     {
       "id": "permanencia-12",
+      "title": "O que um convite permite conhecer",
       "section": "Diálogo entre os referenciais do estudo e os do seminário",
-      "title": "Aprender muda uma relação",
       "presenter": "André · Tópico 4 · Diálogo entre os referenciais do estudo e os do seminário",
+      "html": "<main class=\"argument cream\"><h1>O que um convite permite conhecer</h1><div class=\"argument-body\"><p>Na história de Bertha, o convite de uma professora ganha importância junto de uma lembrança: a de ter passado pelo curso sentindo que poucas pessoas a viam.</p><p>Delory-Momberger ajuda a ler como Bertha compõe essa história. Com Charlot, podemos perguntar o que aquele reconhecimento tornou possível desejar e aprender.</p></div><footer><span class=\"short-cite\">(Silva, 2025; Delory-Momberger, 2022; Charlot, 2022; Reis, 2021)</span><span>12 / 20</span></footer></main>",
       "notes": [
         {
           "label": "Fala-chave",
-          "text": "A aproximação com Bernard Charlot é uma leitura que fazemos no seminário. Podemos perguntar qual é a relação de Nísia consigo, com a filha e com o mundo da infância quando ela passa a escutar a criança de outro modo. Aprender ganha um sentido concreto na relação que se transforma."
+          "text": "Reis mostra que as duas perspectivas se encontram na atenção ao sujeito singular e social, embora façam perguntas diferentes. Pela pesquisa biográfica, interessa como Bertha relaciona episódios separados e lhes atribui um lugar na história que conta hoje. Pela relação com o saber, interessa a atividade em que ela pode se engajar, o sentido dessa atividade e a relação com quem a reconheceu como possível participante."
         },
         {
           "label": "Exemplo e interpretação",
-          "text": "Na dissertação, as categorias empregadas para analisar as entrevistas são os motivos recorrentes e sua gestão biográfica. Delimitar essas contribuições nos permite aproximar os referenciais sem atribuir a Charlot uma etapa metodológica que a autora descreve com outras categorias."
+          "text": "A primeira interpretação tem apoio direto na narrativa. A segunda abre uma pergunta do seminário: o convite mudou apenas a circulação de Bertha ou também o que ela pôde aprender? Para identificar esse aprendizado específico, seria necessário que ela o narrasse. Esse cuidado impede transformar uma boa hipótese em resultado da dissertação."
         },
         {
-          "label": "Passagem para Rute",
-          "text": "Se a formação muda o modo como a estudante reconhece a criança, podemos devolver a pergunta à instituição. Como o curso reconhece a estudante que chega com o filho? A Rute retoma essa questão nas considerações do grupo."
-        },
-        {
-          "label": "Referência",
-          "text": "Silva (2025), p. 48–49, 65–81."
+          "label": "Leituras mobilizadas",
+          "text": "SILVA, Lara Jordana Lima da. Permanência de jovens-mães-estudantes no curso de Pedagogia: narrativas, adversidades e enfrentamentos. 2025. 139 f. Dissertação (Mestrado em Educação) — Universidade Federal de Alagoas, Maceió, 2025.\n\nDELORY-MOMBERGER, Christine. O poder formativo e performativo da narrativa na pesquisa biográfica em educação. Entrevista concedida a Valérie Melin. Debates em Educação, v. 14, n. 35, p. 17–29, 2022.\n\nCHARLOT, Bernard. Dimensões socio/antropológicas e o lugar da narrativa na teoria da relação com o saber. Entrevista concedida a Rosemeire Reis e Soledad Vercellino. Debates em Educação, v. 14, n. 35, p. 1–16, 2022.\n\nREIS, Rosemeire. Diálogos entre as questões de pesquisa que orientam a teoria da relação com o saber de Bernard Charlot e da pesquisa biográfica em educação de Christine Delory-Momberger. Revista Internacional Educon, v. 2, n. 3, e21023003, 2021."
         }
-      ],
-      "html": "<main class=\"scene flip mint\" data-page=\"s12\"><div class=\"copy\"><h1>Aprender muda uma relação</h1><p>A partir de Charlot, o grupo lê essa cena como uma aprendizagem que transforma a relação consigo, com outra pessoa e com o mundo.</p></div><figure><svg role=\"img\" aria-label=\"Dois arcos voltados um para o outro representam escuta.\" viewBox=\"0 0 600 540\"><path d=\"M96 161c118 0 160 154 69 225\"/><path class=\"accent\" d=\"M476 407c-124-9-156-158-65-226\"/><path d=\"M223 273h127\"/><text x=\"74\" y=\"465\">Escutar a filha</text></svg></figure><footer><span>Silva (2025), p. 48–49, 65–81</span><span>12 / 16</span></footer></main>"
+      ]
     },
     {
       "id": "permanencia-13",
-      "section": "Considerações do grupo sobre o trabalho",
-      "title": "Uma decisão para o curso",
-      "presenter": "Rute · Tópico 5 · Considerações do grupo sobre o trabalho",
+      "title": "Quando a Pedagogia chega em casa",
+      "section": "Diálogo entre os referenciais do estudo e os do seminário",
+      "presenter": "André · Tópico 4 · Diálogo entre os referenciais do estudo e os do seminário",
+      "html": "<main class=\"argument mint\"><h1>Quando a Pedagogia chega em casa</h1><div class=\"argument-body\"><p>Nísia reconhece um efeito da formação na maneira de escutar os desejos da filha. É um dos momentos em que a dissertação mostra o que se aprende ao permanecer.</p><p>Reis e Melin ajudam a perceber essa apropriação: o saber da formação ganha relevância quando a estudante consegue usá-lo para interpretar uma situação e agir de outro modo.</p></div><footer><span class=\"short-cite\">(Silva, 2025; Charlot, 2022; Reis; Melin, 2025)</span><span>13 / 20</span></footer></main>",
       "notes": [
         {
           "label": "Fala-chave",
-          "text": "A questão da dupla transforma o resultado da pesquisa em uma decisão institucional concreta. Tanto o acesso a recursos quanto o reconhecimento da estudante em sala entram nessa decisão."
-        },
-        {
-          "label": "Caminhos para acolher as respostas",
-          "text": "Dê 30 segundos às duplas e ouça uma proposta. Se disserem “creche”, explore a compatibilidade com o turno. Se disserem “a professora pode deixar ficar”, discuta como o curso daria continuidade a esse acolhimento entre disciplinas. Se sugerirem apoio de colegas, reconheça seu valor e examine quem ficaria responsável quando esse apoio faltasse. Abra a comparação e retome uma ideia da turma no fechamento."
-        },
-        {
-          "label": "Referência",
-          "text": "Silva (2025), p. 92–105."
-        }
-      ],
-      "html": "<main class=\"workshop yellow\" data-page=\"s13\"><h1>Uma decisão para o curso</h1><p>Que mudança concreta o curso poderia adotar para que uma estudante que chega com o filho consiga ficar e aprender?</p><button class=\"open-case\" type=\"button\" data-open-case aria-haspopup=\"dialog\" aria-controls=\"case-13\">Estrutura e acolhimento</button><dialog id=\"case-13\" aria-labelledby=\"title-13\"><button data-close-case type=\"button\" autofocus>Fechar ×</button><h2 id=\"title-13\">Duas condições para participar</h2><div class=\"case-grid\"><section><h3>Condição material</h3><p>Anália relata que o atendimento integral dos filhos abriu tempo para estudar e trabalhar. Uma proposta de atendimento precisa considerar vagas e turnos.</p></section><section><h3>Pertencimento</h3><p>Em outra ocasião, uma docente pediu que Anália saísse da aula com o filho. O episódio permite discutir como o curso pode combinar formas de acolhimento entre as disciplinas.</p></section></div><small>Silva (2025), p. 92–105, 113–115.</small></dialog><footer><span>Silva (2025), p. 92–105</span><span>13 / 16</span></footer></main>"
-    },
-    {
-      "id": "permanencia-14",
-      "section": "Considerações do grupo sobre o trabalho",
-      "title": "Permanecer também exige acolhimento",
-      "presenter": "Rute · Tópico 5 · Considerações do grupo sobre o trabalho",
-      "notes": [
-        {
-          "label": "Fala-chave",
-          "text": "O relato de Anália nos permite reunir duas experiências. O atendimento integral dos filhos, inclusive com alimentação, mudou o tempo que ela tinha para trabalhar e estudar. Em outra ocasião, já dentro da sala, uma docente pediu que ela saísse com a criança. Conseguir chegar e ter condições de participar dependem de decisões diferentes."
+          "text": "A nota de uma disciplina poderia registrar um desempenho. A história de Nísia permite saber onde ela percebe uma mudança em si. A filha passa a aparecer como alguém cuja vontade merece ser ouvida. A relação com o saber se torna visível numa relação com outra pessoa."
         },
         {
           "label": "Exemplo e interpretação",
-          "text": "Nossa consideração é que a universidade também participa da distribuição do custo do cuidado. Um horário de atendimento ou um critério de acolhimento pode mudar o que a estudante precisa resolver sozinha. Em um curso que forma docentes para trabalhar com a infância, essa questão ganha um peso particular."
+          "text": "Reis e Melin chamam atenção para estudantes que conseguem cumprir expectativas acadêmicas sem necessariamente se apropriar dos conteúdos. O caso de Nísia abre o movimento complementar: ela própria reconhece fora da universidade um uso daquilo que aprendeu nela. É uma aproximação interpretativa do grupo."
         },
         {
-          "label": "Referência",
-          "text": "Silva (2025), p. 103–115."
+          "label": "Leituras mobilizadas",
+          "text": "SILVA, Lara Jordana Lima da. Permanência de jovens-mães-estudantes no curso de Pedagogia: narrativas, adversidades e enfrentamentos. 2025. 139 f. Dissertação (Mestrado em Educação) — Universidade Federal de Alagoas, Maceió, 2025.\n\nCHARLOT, Bernard. Dimensões socio/antropológicas e o lugar da narrativa na teoria da relação com o saber. Entrevista concedida a Rosemeire Reis e Soledad Vercellino. Debates em Educação, v. 14, n. 35, p. 1–16, 2022.\n\nREIS, Rosemeire; MELIN, Valérie. La “relación con el saber” de los estudiantes: dinámicas de apropiación y relevancia de los contenidos académicos. Trayectorias Universitarias, v. 11, n. 21, e199, 2025."
         }
-      ],
-      "html": "<main class=\"scene blue\" data-page=\"s14\"><div class=\"copy\"><h1>Permanecer também exige acolhimento</h1><p>Anália conseguiu atendimento integral para os filhos. Em outro momento, uma professora pediu que ela saísse da aula com a criança. Na mesma trajetória, estrutura e acolhimento mudam o que é possível viver na universidade.</p></div><figure><svg role=\"img\" aria-label=\"Duas condições de permanência se encontram.\" viewBox=\"0 0 600 540\"><circle cx=\"227\" cy=\"247\" r=\"114\"/><circle class=\"accent\" cx=\"367\" cy=\"247\" r=\"114\"/><text x=\"66\" y=\"445\">Estrutura e acolhimento</text></svg></figure><footer><span>Silva (2025), p. 103–115</span><span>14 / 16</span></footer></main>"
+      ]
+    },
+    {
+      "id": "permanencia-14",
+      "title": "O modo de ouvir muda o que aparece",
+      "section": "Diálogo entre os referenciais do estudo e os do seminário",
+      "presenter": "André · Tópico 4 · Diálogo entre os referenciais do estudo e os do seminário",
+      "html": "<main class=\"argument mint\"><h1>O modo de ouvir muda o que aparece</h1><div class=\"argument-body\"><p>Silva acompanha o que as estudantes elaboram em entrevistas. No capítulo 4 de Chagas, blogs, imagens e conversas permitem que os jovens retomem e transformem suas narrativas.</p><p>Os dois trabalhos perguntam pelos sentidos da vida universitária. Cada dispositivo oferece condições distintas para alguém rever o que disse sobre si.</p></div><footer><span class=\"short-cite\">(Silva, 2025; Chagas, 2026; Reis, 2025)</span><span>14 / 20</span></footer></main>",
+      "notes": [
+        {
+          "label": "Fala-chave",
+          "text": "Chagas analisa trajetórias de jovens LGBTQIAPN+ em outro estudo. No ateliê, Marina escolhe cores da bandeira de Alagoas para um tríptico e liga o pertencimento ao estado à possibilidade de construir outro caminho para si. Uma decisão de cor passa a participar da narrativa. Os capítulos 1 e 6 de Reis ajudam a pensar por que diferentes linguagens e ocasiões de retorno produzem materiais interpretativos distintos."
+        },
+        {
+          "label": "Exemplo e interpretação",
+          "text": "Na dissertação de Silva, uma lembrança de Nísia reaparece articulada à sua formação na entrevista. Em Chagas, o mesmo jovem pode revisitar sua história em outros suportes. A comparação esclarece o que cada dispositivo torna observável. Os achados sobre os jovens de Chagas não se transferem às mães da Pedagogia."
+        },
+        {
+          "label": "Passagem para Rute",
+          "text": "Depois de perguntar o que cada desenho deixa conhecer, Rute retoma uma questão que a leitura coloca ao nosso próprio curso de Pedagogia."
+        },
+        {
+          "label": "Leituras mobilizadas",
+          "text": "SILVA, Lara Jordana Lima da. Permanência de jovens-mães-estudantes no curso de Pedagogia: narrativas, adversidades e enfrentamentos. 2025. 139 f. Dissertação (Mestrado em Educação) — Universidade Federal de Alagoas, Maceió, 2025.\n\nCHAGAS, Matheus Ivan da Silva. A universidade como um caminho de descoberta de si: sentidos da vida universitária para três jovens LGBTQIAPN+. 2026. 219 f. Dissertação (Mestrado em Educação) — Universidade Federal de Alagoas, Maceió, 2026.\n\nREIS, Rosemeire. Juventudes, relação com o saber e pesquisa (auto)biográfica: sentidos de aprender & processos de biografização. São Carlos: Pedro & João Editores, 2025."
+        }
+      ]
     },
     {
       "id": "permanencia-15",
+      "title": "Ler depois que os filhos dormem",
+      "section": "Considerações do grupo sobre o trabalho",
+      "presenter": "Rute · Tópico 5 · Considerações do grupo sobre o trabalho",
+      "html": "<main class=\"argument yellow\"><h1>Ler depois que os filhos dormem</h1><div class=\"argument-body\"><p>O que mais nos incomoda na história de Anália é a facilidade com que chamaríamos de dedicação aquilo que lhe custou parte da noite.</p><p>Reconhecemos sua escolha de seguir estudando. Também queremos saber por que, tantas vezes, o tempo que sobra para a mãe é o único tempo que o curso pode contar como disponível.</p></div><footer><span class=\"short-cite\">(Silva, 2025; Delory-Momberger, 2021)</span><span>15 / 20</span></footer></main>",
+      "notes": [
+        {
+          "label": "Fala-chave",
+          "text": "Quando Anália diz que à noite consegue ler sem interrupção, ela nos ensina algo sobre o estudo: acompanhar um argumento exige certa continuidade. Se a gente termina a história elogiando sua capacidade de se organizar, o curso desaparece da explicação. Nossa posição é que ele também precisa responder pelas condições em que pede que as pessoas estudem."
+        },
+        {
+          "label": "Exemplo e interpretação",
+          "text": "Delory-Momberger discute a expectativa social de que cada pessoa construa e justifique a própria trajetória. É dessa discussão que tiramos uma cautela para nossa leitura: valorizar a autoria de Anália sem transformar sua tática em obrigação para todas as mães. Essa é nossa interpretação, e não uma fala atribuída à participante."
+        },
+        {
+          "label": "Leituras mobilizadas",
+          "text": "SILVA, Lara Jordana Lima da. Permanência de jovens-mães-estudantes no curso de Pedagogia: narrativas, adversidades e enfrentamentos. 2025. 139 f. Dissertação (Mestrado em Educação) — Universidade Federal de Alagoas, Maceió, 2025.\n\nDELORY-MOMBERGER, Christine. Da condição à sociedade biográfica. Educar em Revista, Curitiba, v. 37, e77147, 2021."
+        }
+      ]
+    },
+    {
+      "id": "permanencia-16",
+      "title": "O curso também precisa aprender",
+      "section": "Considerações do grupo sobre o trabalho",
+      "presenter": "Rute · Tópico 5 · Considerações do grupo sobre o trabalho",
+      "html": "<main class=\"argument blue\"><h1>O curso também precisa aprender</h1><div class=\"argument-body\"><p>Numa licenciatura que ensina a pensar a infância, uma estudante ouviu que deveria sair da sala com o filho. Para nós, essa é a contradição mais difícil de contornar.</p><p>Defendemos que o colegiado construa com as estudantes um acordo de acolhimento e acompanhe se elas conseguem participar das aulas, dos projetos e dos estágios quando o cuidado combinado falha.</p></div><footer><span class=\"short-cite\">(Silva, 2025; Reis; Silva, 2026)</span><span>16 / 20</span></footer></main>",
+      "notes": [
+        {
+          "label": "Fala-chave",
+          "text": "A proposta do colegiado é nossa. Ela nasce do contraste entre o atendimento integral que ajudou Anália e a situação em que lhe pediram para sair. A existência de um serviço e a possibilidade de participar da aula se decidem em lugares diferentes. A universidade pode agir sobre ambos. Também vale lembrar Nísia: quando a informação sobre o auxílio chega tarde, o benefício pode existir no papel por toda a trajetória da estudante sem ter feito diferença nela."
+        },
+        {
+          "label": "Exemplo e interpretação",
+          "text": "Em outro estudo com jovens da Pedagogia, Reis e Silva mostram como trabalho, deslocamentos e poucas bolsas limitam a participação além da sala. Isso amplia nosso critério: ao avaliar uma política, ouviríamos as estudantes sobre o que passaram a conseguir fazer, inclusive aceitar um convite para um projeto. Para nós, essa mudança diz mais sobre permanência do que uma matrícula isolada."
+        },
+        {
+          "label": "Se houver tempo para a turma",
+          "text": "Que decisão está ao alcance do colegiado já neste semestre? Uma resposta concreta seria combinar como registrar uma situação de cuidado, quem pactua a continuidade da atividade e quando as estudantes poderão avaliar o acordo. A oferta de vagas e horários de atendimento infantil envolve outras instâncias."
+        },
+        {
+          "label": "Leituras mobilizadas",
+          "text": "SILVA, Lara Jordana Lima da. Permanência de jovens-mães-estudantes no curso de Pedagogia: narrativas, adversidades e enfrentamentos. 2025. 139 f. Dissertação (Mestrado em Educação) — Universidade Federal de Alagoas, Maceió, 2025.\n\nREIS, Rosemeire; SILVA, Luiza Cristina Silva. Sentidos dos processos formativos para jovens mulheres da Pedagogia: relação biográfica com o aprender. Educação, Santa Maria, v. 51, 2026."
+        }
+      ]
+    },
+    {
+      "id": "permanencia-17",
       "section": "Leitura indicada",
       "title": "Onde ler as histórias",
       "presenter": "Rute · Leitura indicada",
@@ -341,20 +387,46 @@
           "text": "Silva (2025), p. 65–109."
         }
       ],
-      "html": "<main class=\"scene flip peach\" data-page=\"s15\"><div class=\"copy\"><h1>Voltem às vozes das estudantes</h1><p>Leiam “Algumas reflexões”, p. 102–109. Para acompanhar uma trajetória inteira: Nísia, p. 65–81; Bertha, p. 81–92; Anália, p. 92–102.</p></div><figure><svg role=\"img\" aria-label=\"Marcador de leitura das páginas 102 a 109.\" viewBox=\"0 0 600 540\"><path d=\"M136 86h315v337H136z\"/><path class=\"accent\" d=\"M357 86v111l28-21 28 21V86\"/><text x=\"169\" y=\"299\">102–109</text></svg></figure><footer><span>Silva (2025), p. 65–109</span><span>15 / 16</span></footer></main>"
+      "html": "<main class=\"scene flip peach\" data-page=\"s15\"><div class=\"copy\"><h1>Voltem às vozes das estudantes</h1><p>Leiam “Algumas reflexões”, p. 102–109. Para acompanhar uma trajetória inteira: Nísia, p. 65–81; Bertha, p. 81–92; Anália, p. 92–102.</p></div><figure><svg role=\"img\" aria-label=\"Marcador de leitura das páginas 102 a 109.\" viewBox=\"0 0 600 540\"><path d=\"M136 86h315v337H136z\"/><path class=\"accent\" d=\"M357 86v111l28-21 28 21V86\"/><text x=\"169\" y=\"299\">102–109</text></svg></figure><footer><span class=\"short-cite\">(Silva, 2025)</span><span>17 / 20</span></footer></main>"
     },
     {
-      "id": "permanencia-16",
+      "title": "Referências · 1",
       "section": "Referências",
-      "title": "Referências",
-      "presenter": "Rute · Referências",
-      "html": "<main class=\"bib\" data-page=\"s16\"><h1>Referências</h1><div class=\"bib-grid\"><section><h2><a href=\"https://www.repositorio.ufal.br/handle/123456789/17068\" target=\"_blank\" rel=\"noopener\">Dissertação analisada ↗</a></h2><p>SILVA, Lara Jordana Lima da. <i>Permanência de jovens-mães-estudantes no curso de Pedagogia: narrativas, adversidades e enfrentamentos</i>. 2025. 139 f. Dissertação (Mestrado em Educação) — Universidade Federal de Alagoas, Maceió, 2025.</p></section><section><h2><a href=\"https://doi.org/10.1590/S1413-24782012000300002\" target=\"_blank\" rel=\"noopener\">Pesquisa biográfica ↗</a></h2><p>DELORY-MOMBERGER, Christine. Abordagens metodológicas na pesquisa biográfica. <i>Revista Brasileira de Educação</i>, v. 17, n. 51, p. 523–536, 2012.</p></section><section><h2><a href=\"https://doi.org/10.21814/rpe.19748\" target=\"_blank\" rel=\"noopener\">Escuta e interpretação ↗</a></h2><p>REIS, Rosemeire. Pesquisa biográfica e heterobiografização: fonte de aprendizagens para o/a pesquisador/a. <i>Revista Portuguesa de Educação</i>, v. 33, n. 2, p. 295–309, 2020.</p></section><section><h2><a href=\"https://doi.org/10.28998/2175-6600.2022v14n35p1-16\" target=\"_blank\" rel=\"noopener\">Relação com o saber ↗</a></h2><p>CHARLOT, Bernard. Dimensões socio/antropológicas e o lugar da narrativa na teoria da relação com o saber. Entrevista concedida a Rosemeire Reis e Soledad Vercellino. <i>Debates em Educação</i>, v. 14, n. 35, p. 1–16, 2022.</p></section></div><footer><span>PPGE / UFAL</span><span>16 / 16</span></footer></main>",
+      "presenter": "Rute · Encerramento",
+      "html": "<main class=\"bib\"><h1>Referências</h1><div class=\"bib-grid\"><section><h2><a href=\"https://www.repositorio.ufal.br/handle/123456789/17068\" target=\"_blank\" rel=\"noopener\">Silva, 2025</a></h2><p>SILVA, Lara Jordana Lima da. <i>Permanência de jovens-mães-estudantes no curso de Pedagogia: narrativas, adversidades e enfrentamentos</i>. 2025. 139 f. Dissertação (Mestrado em Educação) — Universidade Federal de Alagoas, Maceió, 2025.</p></section><section><h2>Chagas, 2026</h2><p>CHAGAS, Matheus Ivan da Silva. <i>A universidade como um caminho de descoberta de si: sentidos da vida universitária para três jovens LGBTQIAPN+</i>. 2026. 219 f. Dissertação (Mestrado em Educação) — Universidade Federal de Alagoas, Maceió, 2026.</p></section><section><h2><a href=\"https://doi.org/10.28998/2175-6600.2022v14n35p1-16\" target=\"_blank\" rel=\"noopener\">Charlot, 2022</a></h2><p>CHARLOT, Bernard. Dimensões socio/antropológicas e o lugar da narrativa na teoria da relação com o saber. Entrevista concedida a Rosemeire Reis e Soledad Vercellino. <i>Debates em Educação</i>, v. 14, n. 35, p. 1–16, 2022.</p></section></div><footer><span class=\"short-cite\">Referências</span><span>18 / 20</span></footer></main>",
       "notes": [
         {
-          "label": "Fontes da apresentação",
-          "text": "Silva é a fonte das trajetórias e dos resultados. Delory-Momberger e Reis fundamentam a discussão metodológica. A entrevista com Charlot é a leitura do seminário que o grupo aproxima da experiência de Nísia. Os títulos de cada bloco abrem as publicações."
+          "label": "Obras citadas",
+          "text": "SILVA, Lara Jordana Lima da. Permanência de jovens-mães-estudantes no curso de Pedagogia: narrativas, adversidades e enfrentamentos. 2025. 139 f. Dissertação (Mestrado em Educação) — Universidade Federal de Alagoas, Maceió, 2025.\n\nCHAGAS, Matheus Ivan da Silva. A universidade como um caminho de descoberta de si: sentidos da vida universitária para três jovens LGBTQIAPN+. 2026. 219 f. Dissertação (Mestrado em Educação) — Universidade Federal de Alagoas, Maceió, 2026.\n\nCHARLOT, Bernard. Dimensões socio/antropológicas e o lugar da narrativa na teoria da relação com o saber. Entrevista concedida a Rosemeire Reis e Soledad Vercellino. Debates em Educação, v. 14, n. 35, p. 1–16, 2022."
         }
-      ]
+      ],
+      "id": "permanencia-18"
+    },
+    {
+      "title": "Referências · 2",
+      "section": "Referências",
+      "presenter": "Rute · Encerramento",
+      "html": "<main class=\"bib\"><h1>Referências</h1><div class=\"bib-grid\"><section><h2><a href=\"https://doi.org/10.1590/S1413-24782012000300002\" target=\"_blank\" rel=\"noopener\">Delory-Momberger, 2012</a></h2><p>DELORY-MOMBERGER, Christine. Abordagens metodológicas na pesquisa biográfica. <i>Revista Brasileira de Educação</i>, v. 17, n. 51, p. 523–536, 2012.</p></section><section><h2><a href=\"https://doi.org/10.1590/0104-4060.77147\" target=\"_blank\" rel=\"noopener\">Delory-Momberger, 2021</a></h2><p>DELORY-MOMBERGER, Christine. Da condição à sociedade biográfica. <i>Educar em Revista</i>, Curitiba, v. 37, e77147, 2021.</p></section><section><h2><a href=\"https://doi.org/10.28998/2175-6600.2022v14n35p17-29\" target=\"_blank\" rel=\"noopener\">Delory-Momberger, 2022</a></h2><p>DELORY-MOMBERGER, Christine. O poder formativo e performativo da narrativa na pesquisa biográfica em educação. Entrevista concedida a Valérie Melin. <i>Debates em Educação</i>, v. 14, n. 35, p. 17–29, 2022.</p></section></div><footer><span class=\"short-cite\">Referências</span><span>19 / 20</span></footer></main>",
+      "notes": [
+        {
+          "label": "Obras citadas",
+          "text": "DELORY-MOMBERGER, Christine. Abordagens metodológicas na pesquisa biográfica. Revista Brasileira de Educação, v. 17, n. 51, p. 523–536, 2012.\n\nDELORY-MOMBERGER, Christine. Da condição à sociedade biográfica. Educar em Revista, Curitiba, v. 37, e77147, 2021.\n\nDELORY-MOMBERGER, Christine. O poder formativo e performativo da narrativa na pesquisa biográfica em educação. Entrevista concedida a Valérie Melin. Debates em Educação, v. 14, n. 35, p. 17–29, 2022."
+        }
+      ],
+      "id": "permanencia-19"
+    },
+    {
+      "title": "Referências · 3",
+      "section": "Referências",
+      "presenter": "Rute · Encerramento",
+      "html": "<main class=\"bib\"><h1>Referências</h1><div class=\"bib-grid\"><section><h2><a href=\"https://doi.org/10.47764/e21023003\" target=\"_blank\" rel=\"noopener\">Reis, 2021</a></h2><p>REIS, Rosemeire. Diálogos entre as questões de pesquisa que orientam a teoria da relação com o saber de Bernard Charlot e da pesquisa biográfica em educação de Christine Delory-Momberger. <i>Revista Internacional Educon</i>, v. 2, n. 3, e21023003, 2021.</p></section><section><h2><a href=\"https://pedroejoaoeditores.com.br/produto/juventudes-relacao-com-o-saber-e-pesquisa-autobiografica/\" target=\"_blank\" rel=\"noopener\">Reis, 2025</a></h2><p>REIS, Rosemeire. <i>Juventudes, relação com o saber e pesquisa (auto)biográfica: sentidos de aprender & processos de biografização</i>. São Carlos: Pedro & João Editores, 2025.</p></section><section><h2><a href=\"https://doi.org/10.24215/24690090e199\" target=\"_blank\" rel=\"noopener\">Reis; Melin, 2025</a></h2><p>REIS, Rosemeire; MELIN, Valérie. La “relación con el saber” de los estudiantes: dinámicas de apropiación y relevancia de los contenidos académicos. <i>Trayectorias Universitarias</i>, v. 11, n. 21, e199, 2025.</p></section><section><h2><a href=\"https://doi.org/10.5902/1984644495768\" target=\"_blank\" rel=\"noopener\">Reis; Silva, 2026</a></h2><p>REIS, Rosemeire; SILVA, Luiza Cristina Silva. Sentidos dos processos formativos para jovens mulheres da Pedagogia: relação biográfica com o aprender. <i>Educação</i>, Santa Maria, v. 51, 2026.</p></section></div><footer><span class=\"short-cite\">Referências</span><span>20 / 20</span></footer></main>",
+      "notes": [
+        {
+          "label": "Obras citadas",
+          "text": "REIS, Rosemeire. Diálogos entre as questões de pesquisa que orientam a teoria da relação com o saber de Bernard Charlot e da pesquisa biográfica em educação de Christine Delory-Momberger. Revista Internacional Educon, v. 2, n. 3, e21023003, 2021.\n\nREIS, Rosemeire. Juventudes, relação com o saber e pesquisa (auto)biográfica: sentidos de aprender & processos de biografização. São Carlos: Pedro & João Editores, 2025.\n\nREIS, Rosemeire; MELIN, Valérie. La “relación con el saber” de los estudiantes: dinámicas de apropiación y relevancia de los contenidos académicos. Trayectorias Universitarias, v. 11, n. 21, e199, 2025.\n\nREIS, Rosemeire; SILVA, Luiza Cristina Silva. Sentidos dos processos formativos para jovens mulheres da Pedagogia: relação biográfica com o aprender. Educação, Santa Maria, v. 51, 2026."
+        }
+      ],
+      "id": "permanencia-20"
     }
   ]
 }

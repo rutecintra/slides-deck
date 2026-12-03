@@ -75,13 +75,10 @@ button:focus-visible { outline: 5px solid #b14527; outline-offset: 3px; }
 .bib p { font-size: 27px; line-height: 1.37; }
 
 .kicker { font-size: 22px; line-height: 1.35; }
-.open-case { margin-top: 28px; }
-dialog { width: 1130px; padding: 48px; border: 2px solid #182744; border-radius: 18px; background: #fff8e9; color: #182744; }
-dialog::backdrop { background: rgba(17,30,55,.76); }
-dialog h2 { font-size: 50px; line-height: 1.1; margin: 12px 0 30px; }
-dialog h3 { font-size: 29px; margin: 0 0 12px; color: #873b28; }
-.case-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 38px; }
-dialog .case-grid p { font-size: 28px; line-height: 1.36; }
-dialog [data-close-case] { float: right; color: #182744; padding: 9px 14px; margin-left: 20px; font-size: 20px; background: white; box-shadow: none; }
-@media (prefers-reduced-motion: no-preference) { dialog[open] { animation: case-in .2s ease-out; } @keyframes case-in { from { opacity: .4; transform: translateY(12px); } to { opacity: 1; transform: translateY(0); } } }
-@media print { .open-case { display: none; } }
+
+.argument { padding: 82px 92px; }
+.argument h1 { max-width: 1350px; font-size: 82px; margin: 40px 0 64px; }
+.argument-body { display: grid; grid-template-columns: 1fr 1fr; gap: 70px; }
+.argument-body p { font-size: 39px; line-height: 1.34; }
+.argument-body p + p { border-left: 3px solid var(--accent); padding-left: 48px; }
+.short-cite { font: 18px/1.35 Seminar, sans-serif; }
